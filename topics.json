@@ -4,7 +4,17 @@
    "id": "simple-machines",
    "title": "Simple Machines",
    "blurb": "Levers, ramps, wedges, screws, wheels and pulleys. Practice for the 3rd grade Science Olympiad.",
-   "path": "topics/simple-machines/index.html"
+   "path": "topics/simple-machines/index.html",
+   "icon": "\u2699\ufe0f",
+   "accent": "#1B7F8C"
+  },
+  {
+   "id": "grasp-a-graph",
+   "title": "Grasp a Graph",
+   "blurb": "Read bar, line, circle and picture graphs and Venn diagrams, then build your own. Practice for the 3rd grade Science Olympiad.",
+   "path": "topics/grasp-a-graph/index.html",
+   "icon": "\ud83d\udcca",
+   "accent": "#7B5CD6"
   }
  ]
 }

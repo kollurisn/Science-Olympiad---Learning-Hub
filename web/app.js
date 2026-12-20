@@ -46,4 +46,17 @@ export async function loadBank(url) {
 }
 export const newSeed = () => (Math.random() * 4294967295) >>> 0;
 export const fmt = (x) => (Number.isInteger(x) ? String(x) : String(Math.round(x * 100) / 100));
-export function award(game, n) { saveStars(game, n); document.dispatchEvent(new Event('starschanged')); }
+export function award(game, n) { saveStars(game, n); document.dispatchEvent(new Event('starschanged')); if (n >= 3) confetti(); }
+// A short burst of confetti for a 3-star win. Skipped when the person prefers less motion.
+export function confetti() {
+  try {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const c = el('canvas', { className: 'confetti' }); document.body.append(c);
+    const x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;
+    const cols = ['#1B7F8C', '#F08A24', '#2B6CB0', '#F2B705', '#7B5CD6', '#E85D9A'];
+    const ps = Array.from({ length: 110 }, () => ({ x: c.width / 2, y: c.height * 0.35, vx: (Math.random() - 0.5) * 16, vy: -Math.random() * 14 - 3, s: 5 + Math.random() * 7, r: Math.random() * 6, c: cols[Math.floor(Math.random() * cols.length)] }));
+    let f = 0;
+    const tick = () => { x.clearRect(0, 0, c.width, c.height); ps.forEach((p) => { p.vy += 0.35; p.x += p.vx; p.y += p.vy; p.r += 0.2; x.save(); x.translate(p.x, p.y); x.rotate(p.r); x.fillStyle = p.c; x.fillRect(-p.s / 2, -p.s / 3, p.s, p.s * 0.6); x.restore(); }); if (++f < 120) requestAnimationFrame(tick); else c.remove(); };
+    tick();
+  } catch {}
+}

@@ -1,0 +1,149 @@
+{
+ "id": "grasp-a-graph",
+ "title": "Grasp a Graph",
+ "blurb": "Read bar, line, circle and picture graphs and Venn diagrams, then build your own. Practice for the 3rd grade Science Olympiad.",
+ "byline": "Niharika Kolluri | Coach, Bemis Elementary School, Troy, Michigan",
+ "handouts": [
+  {
+   "n": "00",
+   "title": "What Is a Graph?",
+   "file": "handouts/GraspAGraph_Handout00_What_Is_a_Graph.pdf",
+   "game": "Graph Detective"
+  },
+  {
+   "n": "01",
+   "title": "Bar Graphs",
+   "file": "handouts/GraspAGraph_Handout01_Bar_Graphs.pdf",
+   "game": "Graph Detective"
+  },
+  {
+   "n": "02",
+   "title": "Double Bar Graphs and Keys",
+   "file": "handouts/GraspAGraph_Handout02_Double_Bar_Graphs_and_Keys.pdf",
+   "game": "Graph Detective"
+  },
+  {
+   "n": "03",
+   "title": "Pictographs",
+   "file": "handouts/GraspAGraph_Handout03_Pictographs.pdf",
+   "game": "Graph Detective"
+  },
+  {
+   "n": "04",
+   "title": "Line Graphs",
+   "file": "handouts/GraspAGraph_Handout04_Line_Graphs.pdf",
+   "game": "Graph Detective"
+  },
+  {
+   "n": "05",
+   "title": "Double Line Graphs and Trends",
+   "file": "handouts/GraspAGraph_Handout05_Double_Line_Graphs_and_Trends.pdf",
+   "game": "Graph Detective"
+  },
+  {
+   "n": "06",
+   "title": "Circle Graphs",
+   "file": "handouts/GraspAGraph_Handout06_Circle_Graphs.pdf",
+   "game": "Graph Detective"
+  },
+  {
+   "n": "07",
+   "title": "Venn Diagrams",
+   "file": "handouts/GraspAGraph_Handout07_Venn_Diagrams.pdf",
+   "game": "Graph Detective"
+  },
+  {
+   "n": "08",
+   "title": "Scale and Intervals",
+   "file": "handouts/GraspAGraph_Handout08_Scale_and_Intervals.pdf",
+   "game": "Scale Picker"
+  },
+  {
+   "n": "09",
+   "title": "Titles, Labels and Keys",
+   "file": "handouts/GraspAGraph_Handout09_Titles_Labels_and_Keys.pdf",
+   "game": "Graph Builder"
+  },
+  {
+   "n": "10",
+   "title": "Build a Graph and Test Day",
+   "file": "handouts/GraspAGraph_Handout10_Build_a_Graph_and_Test_Day.pdf",
+   "game": "Station Quiz"
+  }
+ ],
+ "games": [
+  {
+   "key": "detective",
+   "title": "Graph Detective",
+   "file": "games/detective.html",
+   "desc": "Read the graph and answer 10 questions. Bars, lines, circles, pictures and Venn."
+  },
+  {
+   "key": "builder",
+   "title": "Graph Builder",
+   "file": "games/builder.html",
+   "desc": "Build a graph from a data table. Get scored on the same checklist as the event."
+  },
+  {
+   "key": "scale",
+   "title": "Scale Picker",
+   "file": "games/scale.html",
+   "desc": "Which scale fits the data best? Pick the graph that is easiest to read."
+  },
+  {
+   "key": "station",
+   "title": "Station Quiz",
+   "file": "games/station.html",
+   "desc": "Ten questions in two minutes, like the real event."
+  }
+ ],
+ "kids_pdfs": [
+  {
+   "title": "Half-inch Graph Paper",
+   "file": "print/Graph_Paper.pdf",
+   "desc": "Print as many sheets as you need for practice."
+  },
+  {
+   "title": "Kids Practice Tests (print)",
+   "file": "print/Kids_Practice_Tests.pdf",
+   "desc": "Twelve tests of ten questions, questions only."
+  },
+  {
+   "title": "Answer Letters",
+   "file": "print/Answer_Letters.pdf",
+   "desc": "Letters only, for checking the Kids tests."
+  },
+  {
+   "title": "Kids Question Bank",
+   "file": "print/Kids_Question_Bank.pdf",
+   "desc": "All 323 questions, questions only, grouped by handout."
+  }
+ ],
+ "adult": [
+  {
+   "title": "Coach Guide",
+   "file": "adult/Coach_Guide.pdf",
+   "desc": "A six-week plan, teaching routine and common mistakes."
+  },
+  {
+   "title": "Parent Page",
+   "file": "adult/Parent_Page.pdf",
+   "desc": "Five-minute home practice and four questions to ask about any graph."
+  },
+  {
+   "title": "Graph Scoring Sheet",
+   "file": "adult/Scoring_Sheet.pdf",
+   "desc": "The 10-point checklist for a graph a student builds."
+  },
+  {
+   "title": "Coach Answer Key",
+   "file": "adult/Coach_Answer_Key.pdf",
+   "desc": "Answers with the reason for every practice test question."
+  },
+  {
+   "title": "Coach Question Bank",
+   "file": "adult/Coach_Question_Bank.pdf",
+   "desc": "All 323 questions with answers and reasons."
+  }
+ ]
+}

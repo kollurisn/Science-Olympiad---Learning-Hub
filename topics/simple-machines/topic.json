@@ -75,22 +75,26 @@
   {
    "title": "Machine Detective",
    "file": "games/detective.html",
-   "desc": "Name the machine in 10 cases."
+   "desc": "Name the machine in 10 cases.",
+   "key": "detective"
   },
   {
    "title": "Lever Balance",
    "file": "games/lever.html",
-   "desc": "Balance the beam. Find the missing weight or distance."
+   "desc": "Balance the beam. Find the missing weight or distance.",
+   "key": "lever"
   },
   {
    "title": "Ramp and Pulley Lab",
    "file": "games/lab.html",
-   "desc": "Change a ramp or pulley and watch the push change. Then solve 5 challenges."
+   "desc": "Change a ramp or pulley and watch the push change. Then solve 5 challenges.",
+   "key": "lab"
   },
   {
    "title": "Station Quiz",
    "file": "games/station.html",
-   "desc": "Ten questions in two minutes, like the real event."
+   "desc": "Ten questions in two minutes, like the real event.",
+   "key": "station"
   }
  ],
  "adult": [
@@ -110,24 +114,36 @@
    "desc": "Ten stations from household objects, scoring and a score sheet."
   },
   {
-   "title": "Practice Stations (print)",
-   "file": "adult/Practice_Stations.pdf",
-   "desc": "Ten printable stations of ten questions each."
-  },
-  {
    "title": "Answer Key",
    "file": "adult/Answer_Key.pdf",
    "desc": "Answers with a reason for every practice question."
   },
   {
-   "title": "Question Bank",
+   "title": "Coach Question Bank",
    "file": "adult/Question_Bank.pdf",
-   "desc": "All 231 questions with answers."
+   "desc": "All 231 questions with answers and reasons."
   },
   {
    "title": "Add a topic",
    "file": "adult/add-a-topic.html",
    "desc": "How to reuse this site for another topic."
+  }
+ ],
+ "kids_pdfs": [
+  {
+   "title": "Kids Question Bank (print)",
+   "file": "print/Kids_Question_Bank.pdf",
+   "desc": "All 231 questions, questions only, grouped by handout."
+  },
+  {
+   "title": "Answer Letters",
+   "file": "print/Answer_Letters.pdf",
+   "desc": "Letters only, to check the Kids Question Bank."
+  },
+  {
+   "title": "Practice Stations (print)",
+   "file": "print/Practice_Stations.pdf",
+   "desc": "Ten printable stations of ten questions each."
   }
  ]
 }

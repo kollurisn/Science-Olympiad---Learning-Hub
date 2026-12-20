@@ -3,13 +3,20 @@
 <title>Learning Hub</title><link rel="stylesheet" href="web/style.css"></head>
 <body>
 <main class="wrap">
-<div class="card"><h2>Welcome!</h2><p>Read, play and practice. Pick a topic. Type a first name or nickname at the top to save your stars on this device.</p></div>
+<section class="hero">
+<i class="blob b1"></i><i class="blob b2"></i>
+<div><h2>Read it. Play it. Win it.</h2><p>Games, handouts and practice for the Science Olympiad. Type your first name at the top to start collecting stars.</p></div>
+<svg class="art" viewBox="0 0 190 150" aria-hidden="true"><rect x="10" y="132" width="170" height="6" rx="3" fill="#fff" opacity=".8"/><rect class="bar1" x="22" y="70" width="28" height="62" rx="6" fill="#F2B705"/><rect class="bar2" x="58" y="40" width="28" height="92" rx="6" fill="#F08A24"/><rect class="bar3" x="94" y="82" width="28" height="50" rx="6" fill="#E85D9A"/><rect class="bar4" x="130" y="20" width="28" height="112" rx="6" fill="#fff"/><circle cx="160" cy="18" r="10" fill="#F2B705"/></svg>
+</section>
+<div class="shelf"><span class="pill" id="allstars"></span><span class="note">Pick a topic to begin.</span></div>
 <div class="grid" id="topics"></div>
 </main>
 <script type="module">
-import { mountHeader, mountFooter, el, $ } from './web/app.js';
+import { mountHeader, mountFooter, el, $, totalStars } from './web/app.js';
 mountHeader({ title: 'Learning Hub' });
 const r = await fetch('topics.json'); const data = await r.json();
-for (const t of data.topics) $('#topics').append(el('a', { className: 'tile', href: t.path }, `<b>${t.title}</b><small>${t.blurb}</small>`));
+data.topics.forEach((t) => { const a = el('a', { className: 'tile big', href: t.path }, `<span class="ico">${t.icon || '⭐'}</span><b>${t.title}</b><small>${t.blurb}</small><span class="go">Let's go →</span>`); a.style.setProperty('--ac', t.accent || '#1B7F8C'); $('#topics').append(a); });
+const paint = () => { $('#allstars').innerHTML = '<span class="stars">★</span> ' + totalStars() + ' stars collected'; };
+paint(); document.addEventListener('starschanged', paint); document.addEventListener('playerchange', paint);
 mountFooter();
 </script></body></html>

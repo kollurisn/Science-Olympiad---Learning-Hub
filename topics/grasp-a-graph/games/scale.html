@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scale Picker</title><link rel="stylesheet" href="../../../web/style.css"></head>
+<body>
+<main class="wrap" id="main"><p>Loading...</p></main>
+<script type="module">
+import { $, el, mountHeader, mountFooter, newSeed, starHtml, award, getStars } from '../../../web/app.js';
+import { renderGraph } from '../../../web/graphs.js';
+import { loadEngine } from '../../../web/engine.js';
+mountHeader({ title: 'Scale Picker', backHref: '../index.html', backLabel: 'Grasp a Graph' });
+const main = $('#main');
+const engine = await loadEngine(); mountFooter(engine);
+const ROUNDS = 8;
+let seed = newSeed(), r = 0, score = 0;
+const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+const ri = (a, b) => a + Math.floor(rnd() * (b - a + 1));
+const THEMES = [['Pets of Students', 'Kind of pet', 'Number of students', ['Dog', 'Cat', 'Fish', 'Bird']], ['Favorite Fruit', 'Fruit', 'Number of votes', ['Apple', 'Banana', 'Grape', 'Pear']], ['Books Read in May', 'Student', 'Number of books', ['Ana', 'Ben', 'Cy', 'Dee']], ['Recess Games', 'Game', 'Number of children', ['Tag', 'Kickball', 'Swings', 'Tennis']]];
+const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function makeRound() {
+  const th = THEMES[ri(0, THEMES.length - 1)], k = [5, 10][ri(0, 1)];
+  let vals; do { vals = th[3].map(() => k * ri(1, 7)); } while (new Set(vals).size < 3);
+  const mx = Math.max(...vals);
+  const mk = (ymax, step, why) => ({ spec: { type: 'bar', title: th[0], xlabel: th[1], ylabel: th[2], cats: th[3], series: [{ name: 'x', values: vals }], ymax, step }, why });
+  const best = mk(mx, k, 'Good! It starts at 0, ends at the biggest number (' + mx + ') and counts by ' + k + 's.');
+  const big = mk(mx * 4, k * 4, 'The top is much too high. The bars look tiny and hard to read.');
+  const fine = mk(mx, k / 5, 'The lines are too close together. Counting by ' + (k / 5) + 's is too busy for this data.');
+  const opts = shuffle([best, big, fine]);
+  return { vals, opts, ans: opts.indexOf(best), th };
+}
+function start() { r = 0; score = 0; show(); }
+function show() {
+  const q = makeRound();
+  main.innerHTML = '';
+  main.append(el('div', { className: 'row' }, `<span class="kind">Round ${r + 1} of ${ROUNDS}</span><span class="pill">Best: ${starHtml(getStars('scale'))}</span>`));
+  main.append(el('div', { className: 'bar' }, `<i style="width:${(r / ROUNDS) * 100}%"></i>`));
+  main.append(el('h2', {}, 'Which graph has the best scale?'));
+  main.append(el('p', { className: 'note' }, 'Data: ' + q.th[3].map((c, i) => c + ' ' + q.vals[i]).join(', ')));
+  const msg = el('div', { className: 'msg', ariaLive: 'polite' });
+  const next = el('button', { className: 'btn', hidden: true }, r + 1 < ROUNDS ? 'Next round' : 'See my result');
+  const g = el('div', { className: 'choices' });
+  q.opts.forEach((o, k) => {
+    const b = el('button', { className: 'choice' }, renderGraph(o.spec, { w: 420, h: 280 }));
+    b.addEventListener('click', () => {
+      [...g.children].forEach((c, n) => { c.disabled = true; if (n === q.ans) c.classList.add('good'); });
+      if (k === q.ans) { score++; msg.innerHTML = '<b style="color:#2f8f4e">Correct!</b> ' + o.why; }
+      else { b.classList.add('bad'); msg.innerHTML = '<b style="color:#c0392b">Not quite.</b> ' + o.why + ' The best one is highlighted.'; }
+      next.hidden = false; next.focus();
+    });
+    g.append(b);
+  });
+  next.addEventListener('click', () => { r++; r < ROUNDS ? show() : finish(); });
+  main.append(g, msg, next);
+}
+function finish() {
+  const stars = engine.stars_for(score, ROUNDS);
+  award('scale', stars);
+  main.innerHTML = `<div class="card"><h2>Scale expert in training!</h2><p>You picked the best scale <b>${score}</b> of ${ROUNDS} times.</p><p>${starHtml(stars)}</p><p class="note">Remember: start at 0, go a little above the biggest number, count by an easy number.</p></div>`;
+  const again = el('button', { className: 'btn' }, 'Play again'); again.addEventListener('click', start); main.append(again);
+}
+start();
+</script></body></html>

@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Simple Machines</title><link rel="stylesheet" href="../../web/style.css"></head>
+<title>Topic</title><link rel="stylesheet" href="../../web/style.css"></head>
 <body>
 <main class="wrap">
+<section class="hero" id="hero"><i class="blob b1"></i><i class="blob b2"></i><div><h2 id="ht"></h2><p id="hp"></p></div></section>
 <p class="note" id="by"></p>
 <div class="tabs"><button class="on" data-t="kids">For kids</button><button data-t="adults">For coaches and parents</button></div>
 <section id="kids"></section><section id="adults" hidden></section>
@@ -10,17 +11,20 @@
 <script type="module">
 import { mountHeader, mountFooter, el, $, getStars, starHtml } from '../../web/app.js';
 const t = await (await fetch('topic.json')).json();
-mountHeader({ title: t.title, backHref: '../../index.html', backLabel: 'Hub' });
+document.title = t.title; mountHeader({ title: t.title, backHref: '../../index.html', backLabel: 'Hub' });
+$('#ht').textContent = t.title; $('#hp').textContent = t.blurb;
 $('#by').textContent = 'By ' + t.byline;
 const k = $('#kids');
-k.append(el('h2', {}, 'Games'));
+k.append(el('h2', {}, '🎮 Games'));
 const g = el('div', { className: 'grid' });
-const keys = ['detective', 'lever', 'lab', 'station'];
-t.games.forEach((x, n) => g.append(el('a', { className: 'tile', href: x.file }, `<b>${x.title}</b><small>${x.desc}</small><span id="st${n}"></span>`)));
+const keys = t.games.map((x) => x.key);
+const AC = ['#1B7F8C', '#F08A24', '#2B6CB0', '#7B5CD6', '#E85D9A'], IC = { detective: '🕵️', lever: '⚖️', lab: '🧪', station: '⏱️', builder: '🛠️', scale: '📏' };
+t.games.forEach((x, n) => { const a = el('a', { className: 'tile', href: x.file }, `<span class="ico">${IC[x.key] || '🎮'}</span><b>${x.title}</b><small>${x.desc}</small><span id="st${n}"></span><span class="go">Play</span>`); a.style.setProperty('--ac', AC[n % AC.length]); g.append(a); });
 k.append(g);
 const paint = () => keys.forEach((key, n) => { const s = $('#st' + n); if (s) s.innerHTML = starHtml(getStars(key)); });
 paint(); document.addEventListener('playerchange', paint); document.addEventListener('starschanged', paint);
-k.append(el('h2', {}, 'Handouts'));
+if (t.kids_pdfs && t.kids_pdfs.length) { k.append(el('h2', {}, '🖨️ Print and practice')); const pg = el('div', { className: 'grid' }); t.kids_pdfs.forEach((x) => pg.append(el('a', { className: 'tile', href: x.file, target: '_blank', rel: 'noopener' }, `<b>${x.title}</b><small>${x.desc}</small>`))); k.append(pg); }
+k.append(el('h2', {}, '📖 Handouts'));
 k.append(el('p', { className: 'note' }, 'Read one handout, try the activity, then play the game that goes with it.'));
 const h = el('div', { className: 'grid' });
 t.handouts.forEach((x) => h.append(el('a', { className: 'tile', href: x.file, target: '_blank', rel: 'noopener' }, `<b>${x.n}. ${x.title}</b><small>Play next: ${x.game}</small>`)));

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Graph Builder</title><link rel="stylesheet" href="../../../web/style.css"></head>
+<body>
+<main class="wrap" id="main"><p>Loading...</p></main>
+<script type="module">
+import { $, el, mountHeader, mountFooter, newSeed, starHtml, award, getStars } from '../../../web/app.js';
+import { renderGraph, COL } from '../../../web/graphs.js';
+import { loadEngine } from '../../../web/engine.js';
+mountHeader({ title: 'Graph Builder', backHref: '../index.html', backLabel: 'Grasp a Graph' });
+const main = $('#main');
+const engine = await loadEngine(); mountFooter(engine);
+const TYPES = ['bar graph', 'double bar graph', 'line graph', 'double line graph', 'circle graph'];
+// Each task: a data table, the right graph type, and menus of good and weak choices.
+const TASKS = [
+  { type: 'bar graph', title: ['Favorite Fruit at Our School', 'Graph', 'Fruit and Numbers'], xl: ['Kind of fruit', 'Fruit', 'Numbers'], yl: ['Number of students', 'Students', 'Number'], cats: ['Apple', 'Banana', 'Grape', 'Orange'], series: [['Students', [8, 12, 6, 10]]], line: false },
+  { type: 'bar graph', title: ['Pets of Students at Our School', 'Pets', 'Bars about Pets'], xl: ['Kind of pet', 'Pets', 'Numbers'], yl: ['Number of students', 'Number', 'Students'], cats: ['Dog', 'Cat', 'Fish', 'Bird'], series: [['Students', [10, 15, 5, 20]]], line: false },
+  { type: 'line graph', title: ['Height of a Bean Plant', 'Plant', 'A Line Graph'], xl: ['Week', 'Time', 'Numbers'], yl: ['Height (cm)', 'Height', 'Number'], cats: ['Wk 1', 'Wk 2', 'Wk 3', 'Wk 4', 'Wk 5'], series: [['Height', [2, 4, 6, 8, 10]]], line: true },
+  { type: 'double bar graph', title: ['Reptiles at Two Zoos', 'Zoos', 'Reptile Bars'], xl: ['Kind of reptile', 'Reptiles', 'Zoo'], yl: ['Number of reptiles', 'Number', 'Zoos'], cats: ['Turtles', 'Snakes', 'Lizards', 'Crocs'], series: [['Detroit', [4, 14, 8, 2]], ['Toledo', [6, 10, 16, 6]]], line: false },
+  { type: 'double line graph', title: ['Ice Cream Sold at Two Stores', 'Ice Cream', 'Lines'], xl: ['Day of the week', 'Days', 'Store'], yl: ['Cones sold', 'Cones', 'Number'], cats: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], series: [['Store A', [10, 15, 20, 25, 30]], ['Store B', [30, 25, 20, 15, 10]]], line: true },
+  { type: 'line graph', title: ['Afternoon Temperature', 'Weather', 'Degrees'], xl: ['Day of the week', 'Days', 'Numbers'], yl: ['Temperature (\u00B0F)', 'Temp', 'Number'], cats: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], series: [['Temp', [50, 60, 60, 40, 30]]], line: true },
+];
+const gcd = (a, b) => (b ? gcd(b, a % b) : a);
+const best = (t) => { const all = t.series.flatMap((s) => s[1]); const g = all.reduce(gcd, 0); const step = [10, 5, 2, 1].find((x) => g % x === 0); const mx = Math.max(...all); return { step, max: Math.ceil(mx / step) * step, mx }; };
+let last = -1;
+function start() {
+  let n; do { n = Math.floor(Math.random() * TASKS.length); } while (n === last);
+  last = n; build(TASKS[n]);
+}
+function build(t) {
+  const B = best(t); const dbl = t.series.length > 1;
+  const pick = { type: null, title: null, xl: null, yl: null, max: null, step: null, key: null };
+  const maxOpts = [B.max, B.max * 4, B.mx - B.step]; // good, too big, too small
+  const stepOpts = [B.step, 3, 7];
+  const shuf = (a) => a.map((v) => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
+  const mo = shuf(maxOpts), so = shuf(stepOpts), to = shuf(t.title), xo = shuf(t.xl), yo = shuf(t.yl);
+  const data = t.series.map((s) => s[1].map(() => null));
+  main.innerHTML = '';
+  main.append(el('p', { className: 'kind' }, 'Build this graph'));
+  main.append(el('div', { className: 'card' }, `<b>Data table</b><table class="sum"><thead><tr><th></th>${t.cats.map((c) => '<th>' + c + '</th>').join('')}</tr></thead><tbody>${t.series.map((s) => `<tr><td><b>${s[0]}</b></td>${s[1].map((v) => '<td>' + v + '</td>').join('')}</tr>`).join('')}</tbody></table><p class="note">Pick a graph type, then choose the title, labels, scale and interval. Then plot every point by tapping the graph.</p>`));
+  const form = el('div', { className: 'builder' });
+  const sel = (label, key, opts, fmt = (x) => x) => {
+    const w = el('label', { className: 'sl' }, label + ' ');
+    const s = el('select', {}, '<option value="">Choose...</option>' + opts.map((o, i) => `<option value="${i}">${fmt(o)}</option>`).join(''));
+    s.addEventListener('change', () => { pick[key] = s.value === '' ? null : opts[+s.value]; redraw(); });
+    w.append(s); form.append(w);
+  };
+  sel('1. Type of graph', 'type', shuf(TYPES));
+  sel('2. Title', 'title', to); sel('3. Label under the bottom (x-axis)', 'xl', xo); sel('4. Label on the side (y-axis)', 'yl', yo);
+  sel('5. Top of the scale', 'max', mo); sel('6. Counting by (interval)', 'step', so);
+  sel('7. Does this graph need a key?', 'key', ['Yes', 'No']);
+  main.append(form);
+  const tabs = el('div', { className: 'tabs' });
+  let cur = 0;
+  if (dbl) t.series.forEach((s, i) => { const b = el('button', {}, 'Plot: ' + s[0]); b.style.borderColor = COL[i]; b.addEventListener('click', () => { cur = i; [...tabs.children].forEach((c, k) => c.classList.toggle('on', k === i)); }); tabs.append(b); });
+  if (dbl) { tabs.children[0].classList.add('on'); main.append(tabs); }
+  const W = 560, H = 360, L = 62, R = 16, Tp = 40, Bm = 56, pw = W - L - R, ph = H - Tp - Bm;
+  const holder = el('div', { className: 'gfig' }); main.append(holder);
+  const sx = pw / t.cats.length;
+  const ready = () => pick.max && pick.step;
+  const redraw = () => {
+    let s = '';
+    if (pick.title) s += `<text x="${L + pw / 2}" y="22" text-anchor="middle" font-size="15" font-weight="700">${pick.title}</text>`;
+    if (pick.xl) s += `<text x="${L + pw / 2}" y="${H - 8}" text-anchor="middle" font-size="12">${pick.xl}</text>`;
+    if (pick.yl) s += `<text x="15" y="${Tp + ph / 2}" text-anchor="middle" font-size="12" transform="rotate(-90 15 ${Tp + ph / 2})">${pick.yl}</text>`;
+    if (ready()) {
+      for (let v = 0; v <= pick.max + 1e-9; v += pick.step) { const y = Tp + ph - (v / pick.max) * ph; s += `<line x1="${L}" y1="${y}" x2="${L + pw}" y2="${y}" stroke="${v === 0 ? '#777' : '#ddd'}"/><text x="${L - 6}" y="${y + 4}" text-anchor="end" font-size="11">${v}</text>`; }
+      s += `<line x1="${L}" y1="${Tp}" x2="${L}" y2="${Tp + ph}" stroke="#777" stroke-width="1.5"/>`;
+    } else s += `<text x="${L + pw / 2}" y="${Tp + ph / 2}" text-anchor="middle" font-size="14" fill="#889">Choose the top of the scale and what to count by.</text>`;
+    t.cats.forEach((c, i) => { s += `<text x="${L + (i + 0.5) * sx}" y="${Tp + ph + 16}" text-anchor="middle" font-size="11">${c}</text>`; });
+    const yOf = (v) => Tp + ph - (v / pick.max) * ph;
+    if (ready()) data.forEach((row, j) => {
+      const pts = [];
+      row.forEach((v, i) => {
+        if (v == null) return;
+        const bw = dbl ? sx * 0.36 : sx * 0.6, cx = L + (i + 0.5) * sx, x0 = dbl ? cx - sx * 0.38 + j * bw : cx - bw / 2;
+        if (!t.line) s += `<rect x="${x0}" y="${yOf(v)}" width="${bw}" height="${Tp + ph - yOf(v)}" fill="${COL[j]}"/>`;
+        else pts.push([cx, yOf(v)]);
+        s += `<text x="${t.line ? cx : x0 + bw / 2}" y="${yOf(v) - 4}" text-anchor="middle" font-size="10" fill="#333">${v}</text>`;
+      });
+      if (t.line && pts.length) { s += `<polyline points="${pts.map((p) => p.join(',')).join(' ')}" fill="none" stroke="${COL[j]}" stroke-width="3"/>` + pts.map((p) => `<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="${COL[j]}"/>`).join(''); }
+    });
+    if (pick.key === 'Yes') t.series.forEach((se, j) => { s += `<rect x="${W - 110}" y="${34 + j * 18}" width="12" height="12" fill="${COL[j]}"/><text x="${W - 94}" y="${44 + j * 18}" font-size="11">${se[0]}</text>`; });
+    holder.innerHTML = `<svg id="plot" viewBox="0 0 ${W} ${H}" font-family="system-ui,Arial,sans-serif" style="touch-action:manipulation">${s}</svg>`;
+    $('#plot').addEventListener('pointerdown', (e) => {
+      if (!ready()) return;
+      const r = e.currentTarget.getBoundingClientRect(), x = (e.clientX - r.left) * W / r.width, y = (e.clientY - r.top) * H / r.height;
+      const i = Math.floor((x - L) / sx); if (i < 0 || i >= t.cats.length || y < Tp - 4 || y > Tp + ph + 4) return;
+      const v = Math.max(0, Math.min(pick.max, Math.round(((Tp + ph - y) / ph) * pick.max)));
+      data[cur][i] = v; redraw();
+    });
+  };
+  redraw();
+  main.append(el('p', { className: 'note' }, 'Tap above a label to place its bar or dot. Tap again to move it. The number shows the value you chose.'));
+  const done = el('button', { className: 'btn' }, 'Check my graph');
+  const out = el('div', {});
+  done.addEventListener('click', () => grade());
+  main.append(done, out);
+  function grade() {
+    const rows = []; let score = 0;
+    const add = (name, ok, msg) => { if (ok) score++; rows.push(`<tr><td>${ok ? '✔' : '✘'}</td><td>${name}</td><td class="note">${ok ? '' : msg}</td></tr>`); };
+    add('Type of graph', pick.type === t.type, 'This data needs a ' + t.type + '.');
+    add('Title', pick.title === t.title[0], 'A good title says what and where: "' + t.title[0] + '".');
+    add('x-axis label', pick.xl === t.xl[0], 'Use "' + t.xl[0] + '".');
+    add('y-axis label', pick.yl === t.yl[0], 'Use "' + t.yl[0] + '" (what is counted, with units).');
+    add('Scale', pick.max != null && pick.max >= B.mx && pick.max <= B.max + B.step, 'The top should be a little above ' + B.mx + ': try ' + B.max + '.');
+    add('Interval', pick.step === B.step, 'Count by ' + B.step + 's so every number is easy to find.');
+    add('Key', pick.key === (dbl ? 'Yes' : 'No'), dbl ? 'Two colors need a key.' : 'One set of data does not need a key.');
+    let wrong = 0; t.series.forEach((s, j) => s[1].forEach((v, i) => { if (data[j][i] !== v) wrong++; }));
+    const dp = Math.max(0, 3 - wrong); score += dp;
+    rows.push(`<tr><td>${dp === 3 ? '✔' : '✘'}</td><td>Data points (3 points)</td><td class="note">${wrong === 0 ? '' : wrong + ' wrong or missing. You get ' + dp + ' of 3.'}</td></tr>`);
+    const stars = engine.stars_for(score, 10); award('builder', stars);
+    const full = { type: t.line ? 'line' : 'bar', title: t.title[0], xlabel: t.xl[0], ylabel: t.yl[0], cats: t.cats, series: t.series.map((s) => ({ name: s[0], values: s[1] })), ymax: B.max, step: B.step };
+    out.innerHTML = `<div class="card"><h2>Score: ${score} of 10</h2><p>${starHtml(stars)}</p><table class="sum"><tbody>${rows.join('')}</tbody></table><h3>A good answer looks like this</h3><div class="gfig">${renderGraph(full)}</div></div>`;
+    const again = el('button', { className: 'btn' }, 'Build another graph'); again.addEventListener('click', start); out.append(again);
+    done.hidden = true; out.scrollIntoView({ behavior: 'smooth' });
+  }
+}
+start();
+</script></body></html>
