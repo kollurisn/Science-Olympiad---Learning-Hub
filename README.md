@@ -1,7 +1,15 @@
 # Learning Hub
 
-Handouts, games and practice for kids, with teaching pages for coaches and parents.
-First topic: **Simple Machines** (3rd grade Science Olympiad), by Niharika Kolluri | Coach, Bemis Elementary School, Troy, Michigan.
+### 👉 Open the site: **https://kollurisn.github.io/Science-Olympiad---Learning-Hub/**
+
+Handouts, games and practice for kids, with teaching pages for coaches and parents. Made for the 3rd grade Science Olympiad by Niharika Kolluri | Coach, Bemis Elementary School, Troy, Michigan.
+
+| Topic | What kids get |
+|---|---|
+| ⚙️ [Simple Machines](https://kollurisn.github.io/Science-Olympiad---Learning-Hub/topics/simple-machines/index.html) | 11 handouts, 231 questions, 4 games, printable practice |
+| 📊 [Grasp a Graph](https://kollurisn.github.io/Science-Olympiad---Learning-Hub/topics/grasp-a-graph/index.html) | 11 handouts, 323 questions, 4 games (Graph Builder scores your graph), printable practice tests |
+
+Stars are saved in each browser only. No accounts and no tracking.
 
 ## What is here
 
@@ -9,7 +17,7 @@ First topic: **Simple Machines** (3rd grade Science Olympiad), by Niharika Kollu
 index.html                 home page, one card per topic (reads topics.json)
 web/                       shared styles and helpers, engine loader, JavaScript backup engine
 core/                      Rust crate quiz_core: pick questions, score a station, stars (any topic)
-topics/simple-machines/
+topics/simple-machines/ and topics/grasp-a-graph/   one folder per topic
   topic.json               title, byline, handouts, games, adult pages
   bank/questions.json      231 original questions
   physics/                 Rust crate sm_physics: ideal machine rules, with tests
