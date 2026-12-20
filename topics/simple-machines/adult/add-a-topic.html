@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Add a topic</title><link rel="stylesheet" href="../../../web/style.css"></head>
+<body>
+<header class="top"><a href="../index.html">&larr; Simple Machines</a><h1>Add a topic</h1></header>
+<main class="wrap">
+<p>Each topic is one folder under <code>topics/</code> with the same shape. Copy <code>topics/simple-machines</code>, rename it (for example <code>grasp-a-graph</code>), then change the content.</p>
+<div class="card"><h3>Checklist</h3><ol>
+<li>Copy the folder and change <code>topic.json</code>: title, blurb, byline, list of handouts, games and adult pages.</li>
+<li>Add the topic to <code>topics.json</code> at the top of the repo so it gets a card on the home page.</li>
+<li>Handouts: copy <code>handouts/source/sciencehandout.sty</code> and one handout as a pattern. Change the title, the series name in <code>\date</code>, and the colour if you like. Compile with pdfLaTeX twice, put the PDFs in <code>handouts/</code>.</li>
+<li>Question bank: write <code>bank/questions.json</code> with the same fields: id, topic, handout, kind (identify or concept), points, machine (identify only, any label to mix by), question, options (3), answer (0 to 2), why.</li>
+<li>Games: copy <code>games/detective.html</code> and <code>games/station.html</code>. They read the bank, so they work for any topic. Change the titles and the paths.</li>
+<li>Physics: if the topic needs its own rules, copy <code>physics/</code> as a new Rust crate, add it to the workspace in <code>Cargo.toml</code>, and add test vectors to <code>tests/vectors.json</code>.</li>
+<li>Adult pages: write a coach guide, parent page and station kit in the same style, put the PDFs in <code>adult/</code>.</li>
+<li>Run <code>cargo test</code> and <code>node --test tests/engine_js.test.mjs</code>, open the site locally, then push.</li>
+</ol></div>
+<div class="card"><h3>Open the site on your computer</h3><p>Pages use modules, so open them through a small web server, not by double-clicking: run <code>python3 -m http.server 8000</code> in the repo folder and visit <code>http://localhost:8000</code>.</p></div>
+</main></body></html>

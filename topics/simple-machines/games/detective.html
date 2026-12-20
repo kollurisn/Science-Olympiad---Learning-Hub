@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Machine Detective</title><link rel="stylesheet" href="../../../web/style.css"></head>
+<body>
+<main class="wrap" id="main"><p>Loading...</p></main>
+<script type="module">
+import { $, el, mountHeader, mountFooter, loadBank, newSeed, starHtml, award, getStars } from '../../../web/app.js';
+import { loadEngine } from '../../../web/engine.js';
+mountHeader({ title: 'Machine Detective', backHref: '../index.html', backLabel: 'Simple Machines' });
+const main = $('#main');
+const [engine, bank] = await Promise.all([loadEngine(), loadBank('../bank/questions.json')]);
+mountFooter(engine);
+const byId = Object.fromEntries(bank.list.map(q => [q.id, q]));
+const ROUNDS = 10;
+let ids, i, score;
+
+function start() {
+  ids = JSON.parse(engine.pick_identify(bank.text, newSeed(), ROUNDS));
+  i = 0; score = 0; show();
+}
+function show() {
+  const q = byId[ids[i]];
+  main.innerHTML = '';
+  main.append(el('div', { className: 'row' }, `<span class="kind">Case ${i + 1} of ${ROUNDS}</span><span class="pill">Best: ${starHtml(getStars('detective'))}</span>`));
+  main.append(el('div', { className: 'bar' }, `<i style="width:${(i / ROUNDS) * 100}%"></i>`));
+  main.append(el('h2', {}, q.question));
+  const opts = el('div', { className: 'opts' });
+  const msg = el('div', { className: 'msg', ariaLive: 'polite' });
+  const next = el('button', { className: 'btn', hidden: true }, i + 1 < ROUNDS ? 'Next case' : 'See my result');
+  q.options.forEach((o, k) => {
+    const b = el('button', { className: 'opt' }, o);
+    b.addEventListener('click', () => {
+      [...opts.children].forEach((c, n) => { c.disabled = true; if (n === q.answer) c.classList.add('good'); });
+      if (k === q.answer) { score++; msg.innerHTML = '<b style="color:#2f8f4e">Correct!</b> ' + q.why; }
+      else { b.classList.add('bad'); msg.innerHTML = '<b style="color:#c0392b">Not quite.</b> ' + q.why; }
+      next.hidden = false; next.focus();
+    });
+    opts.append(b);
+  });
+  next.addEventListener('click', () => { i++; i < ROUNDS ? show() : finish(); });
+  main.append(opts, msg, next);
+}
+function finish() {
+  const stars = engine.stars_for(score, ROUNDS);
+  award('detective', stars);
+  main.innerHTML = `<div class="card"><h2>Case closed!</h2><p>You solved <b>${score}</b> of ${ROUNDS}.</p><p>${starHtml(stars)}</p><p class="note">${stars === 3 ? 'Master detective!' : stars >= 1 ? 'Good work. Try again for more stars.' : 'Keep practicing. Read the reasons after each answer.'}</p></div>`;
+  const again = el('button', { className: 'btn' }, 'Play again');
+  again.addEventListener('click', start);
+  main.append(again);
+}
+start();
+</script></body></html>

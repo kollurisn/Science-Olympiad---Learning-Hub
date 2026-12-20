@@ -1,0 +1,192 @@
+\documentclass[nobib]{tufte-handout}
+\usepackage{sciencehandout}
+\title{What Do Machines Trade?}
+\handoutauthor
+\date{Simple Machines \textperiodcentered{} Handout 9}
+
+\begin{document}
+\maketitle
+\gearlogo
+
+\begin{abstract}
+\noindent Every simple machine makes a trade. You get something, and you give something up. Once you see the trade, you can answer almost any machine question without a formula.
+\end{abstract}
+
+\begin{guess}
+A machine makes your push smaller. What gets bigger?\par\smallskip
+\textbf{(a)}\ The distance you push\par \textbf{(b)}\ The weight of the load\par \textbf{(c)}\ The work you do\par\smallskip
+\textit{The answer is in the section ``The big trade.''}
+\end{guess}
+
+\needspace{8\baselineskip}\section{Four things a machine can change}
+
+\newthought{A simple machine changes} the way a force works in up to four ways:
+
+\begin{center}\small
+\begin{tabular}{p{4.3cm}p{5.2cm}}
+\toprule
+\textbf{It can change} & \textbf{Example} \\
+\midrule
+the \textbf{force} (how hard you push) & a ramp makes the push smaller \\
+the \textbf{distance} (how far you move) & a pulley makes you pull more rope \\
+the \textbf{speed} (how fast things move) & the end of a long lever moves fast \\
+the \textbf{direction} (which way you push) & a flagpole pulley: pull down, flag goes up \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent Here is what happens from your point of view as you use some machines:
+
+\begin{center}\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{3.5cm}p{1.6cm}p{1.8cm}p{2.2cm}}
+\toprule
+\textbf{Machine} & \textbf{Your force} & \textbf{Your distance} & \textbf{Direction changes?} \\
+\midrule
+Long ramp & smaller & longer & no \\
+4-strand pulley & smaller & longer & no \\
+Fixed pulley & same & same & yes \\
+First class lever, long effort arm & smaller & longer & yes \\
+Third class lever (tongs) & bigger & shorter & no \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent Notice the pattern: whenever the force gets smaller, the distance gets longer.
+
+\needspace{8\baselineskip}\section{The big trade}
+
+\newthought{The trade has a rule.} For an ideal machine the work you put in equals the work that comes out. Work is force times distance, so:
+
+\begin{center}
+\textbf{Force In} $\times$ \textbf{Distance In} $=$ \textbf{Force Out} $\times$ \textbf{Distance Out}
+\end{center}
+
+\noindent Try it with three machines:
+
+\begin{center}\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{2.7cm}rrrr}
+\toprule
+\textbf{Machine} & \textbf{Force In} & \textbf{Distance In} & \textbf{Force Out} & \textbf{Distance Out} \\
+\midrule
+Ramp & 4 pounds & 6 feet & 12 pounds & 2 feet \\
+4-strand pulley & 5 pounds & 12 feet & 20 pounds & 3 feet \\
+Lever, arms 6 and 2 & 2 pounds & 6 inches & 6 pounds & 2 inches \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent Check each row. Ramp: $4 \times 6 = 24$ and $12 \times 2 = 24$. Pulley: $5 \times 12 = 60$ and $20 \times 3 = 60$. Lever: $2 \times 6 = 12$ and $6 \times 2 = 12$. They match, so the answer to the Guess first is \textbf{(a)}: the distance gets bigger.\word{Trade-off}{Getting something good by giving up something else.}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[lbl,anchor=south west] at (0,4.6) {\textbf{Lifting a 12-pound box 2 feet with three ramps}};
+\draw[gnd] (0,0) -- (8.6,0);
+% group 1: 4 ft ramp, push 6, distance 4
+\foreach \x/\p/\d/\L in {0.4/6/4/4, 3.2/4/6/6, 6.0/2/12/12}{
+  \fill[effortc] (\x,0) rectangle (\x+0.9,\p*0.3);
+  \node[elbl,above] at (\x+0.45,\p*0.3) {\p};
+  \fill[loadc] (\x+1.0,0) rectangle (\x+1.9,\d*0.25);
+  \node[llbl,above] at (\x+1.45,\d*0.25) {\d};
+  \node[lbl,anchor=north] at (\x+0.95,-0.1) {\L-ft ramp};
+}
+\node[elbl,anchor=west] at (0.4,4.2) {blue: push (pounds)};
+\node[llbl,anchor=west] at (4.2,4.2) {orange: distance (feet)};
+\end{tikzpicture}
+\caption{A longer ramp means a smaller push but a longer path.}
+\end{figure}
+
+\needspace{8\baselineskip}\section{Faster or farther?}
+
+\newthought{Speed} is how far something moves in a certain time. On a lever, both ends take the same time to swing. The end that moves farther is the end that moves \textbf{faster}.
+
+\noindent If the effort arm is longer, the effort end moves farther and faster than the load end. If the effort arm is shorter, like in tongs, the \emph{load} end moves farther and faster. That is why third class levers are used for speed and reach.
+
+\begin{keyidea}
+Ask two questions: Which way is the force (smaller or bigger)? Which end moves farther? They always point opposite ways. A smaller force means a longer path.
+\end{keyidea}
+
+\needspace{8\baselineskip}\section{Words to know}
+
+\begin{center}\small
+\begin{tabular}{p{3.3cm}p{6.2cm}}
+\toprule
+\textbf{Work} & Force times distance. \\
+\textbf{Work in} & What you put in. \\
+\textbf{Work out} & What the machine gives. \\
+\textbf{Trade} & Less force for more distance. \\
+\textbf{Speed} & How fast something moves. \\
+\textbf{Ideal} & No friction. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\needspace{8\baselineskip}\section{More examples, step by step}
+
+\noindent Read each example slowly. Cover the answer with your hand and try it first.
+
+\noindent\textbf{Example 1.} \textbf{Lever.} You lift a 12-pound load 2 feet. Work out $= 12 \times 2 = 24$. With effort 6, you move $24 \div 6 = 4$ feet.\par\smallskip
+
+\noindent\textbf{Example 2.} \textbf{Ramp.} Lift 20 pounds up 3 feet: work $= 60$. The ramp is 12 feet long, so effort $= 60 \div 12 = 5$ pounds.\par\smallskip
+
+\noindent\textbf{Example 3.} \textbf{Pulley.} A 9-pound load rises 2 feet: work $= 18$. With 3 strands, effort is 3 pounds and you pull $18 \div 3 = 6$ feet.\par\smallskip
+
+\noindent\textbf{Example 4.} \textbf{Faster or farther.} A long lever moves your hand a long way for a short move of the load. Your hand moves faster.\par\smallskip
+
+\begin{handsfact}[Mistakes to avoid]
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item Thinking you get something for nothing. Less force means more distance.
+  \item Thinking work out can be larger than work in.
+  \item Mixing up force and distance.
+\end{itemize}
+\end{handsfact}
+
+\needspace{13\baselineskip}
+\begin{tryit}
+\textbf{You need:} a toy car or small box, a rubber band, a ruler, a board, books.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+  \item Loop the rubber band around the toy. Hold the free end and pull the toy up a short, steep ramp. Measure how much the rubber band stretches.
+  \item Do the same on a long, gentle ramp that rises to the same height.
+  \item Write down the stretch and the length of each ramp.
+  \item \textbf{What to notice:} the long ramp has less stretch (a smaller pull), and a longer path. You traded force for distance.
+\end{enumerate}
+\end{tryit}
+
+\vspace{6pt}
+\needspace{15\baselineskip}
+\begin{checkyourself}
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item A machine makes the force smaller. The distance you push becomes \textbf{(a)} smaller \enskip \textbf{(b)} the same \enskip \textbf{(c)} larger.
+  \item A ramp 6 feet long lifts a 12-pound box 2 feet. The push needed is \textbf{(a)} 2 pounds \enskip \textbf{(b)} 4 pounds \enskip \textbf{(c)} 6 pounds.
+  \item A single fixed pulley, like a flagpole's, changes the \textbf{(a)} direction of the force \enskip \textbf{(b)} size of the force \enskip \textbf{(c)} distance only.
+  \item A lever has a longer effort arm than load arm. Which end moves faster?
+\end{enumerate}
+\end{checkyourself}
+
+\vspace{6pt}
+\noindent{\small\textbf{Answers:} \emph{Guess first:} (a). \enskip 1.~(c). \enskip 2.~(b), $12 \times 2 = 24$ and $24 \div 6 = 4$. \enskip 3.~(a). \enskip 4.~The effort end moves farther in the same time, so it moves faster.}
+
+\needspace{14\baselineskip}
+\begin{checkyourself}[More practice]
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item Work in is 40 and the machine is ideal. What is work out?
+  \item You push 5 pounds over 8 feet. Work in is 40. The load moves 2 feet. How much force?
+  \item Easier job means less force and what else?
+  \item Lift 30 pounds up 2 feet (work 60) with a 10-pound push. How long is the ramp?
+  \item What does an ideal machine NOT change?
+  \item 3 strands. You pull 9 feet. How far does the load rise?
+\end{enumerate}
+\end{checkyourself}
+
+\vspace{6pt}
+\noindent{\small\textbf{Answers to more practice:} 1.~40. \enskip 2.~$40\div2=20$ pounds. \enskip 3.~More distance. \enskip 4.~6 feet. \enskip 5.~The amount of work. \enskip 6.~3 feet.}
+
+\vspace{4pt}
+\noindent{\small\textbf{Play next:} Ramp and Pulley Lab.}
+
+\vspace{6pt}
+\noindent{\footnotesize\color{gray}Simple Machines handout series. Questions written for practice for the Elementary Science Olympiad.}
+
+\end{document}

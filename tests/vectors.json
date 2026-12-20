@@ -1,0 +1,560 @@
+{
+ "physics": [
+  {
+   "fn": "work",
+   "args": [
+    5,
+    3
+   ],
+   "want": 15
+  },
+  {
+   "fn": "work",
+   "args": [
+    4,
+    7
+   ],
+   "want": 28
+  },
+  {
+   "fn": "mechanical_advantage",
+   "args": [
+    15,
+    5
+   ],
+   "want": 3
+  },
+  {
+   "fn": "mechanical_advantage",
+   "args": [
+    20,
+    4
+   ],
+   "want": 5
+  },
+  {
+   "fn": "lever_ma",
+   "args": [
+    6,
+    2
+   ],
+   "want": 3
+  },
+  {
+   "fn": "lever_ma",
+   "args": [
+    3,
+    6
+   ],
+   "want": 0.5
+  },
+  {
+   "fn": "lever_ma",
+   "args": [
+    10,
+    2
+   ],
+   "want": 5
+  },
+  {
+   "fn": "lever_effort",
+   "args": [
+    6,
+    2,
+    3
+   ],
+   "want": 4
+  },
+  {
+   "fn": "lever_effort",
+   "args": [
+    9,
+    1,
+    3
+   ],
+   "want": 3
+  },
+  {
+   "fn": "lever_effort",
+   "args": [
+    4,
+    3,
+    6
+   ],
+   "want": 2
+  },
+  {
+   "fn": "lever_tilt",
+   "args": [
+    6,
+    2,
+    2,
+    6
+   ],
+   "want": 0
+  },
+  {
+   "fn": "lever_tilt",
+   "args": [
+    6,
+    2,
+    1,
+    2
+   ],
+   "want": 10
+  },
+  {
+   "fn": "lever_tilt",
+   "args": [
+    2,
+    2,
+    3,
+    2
+   ],
+   "want": -2
+  },
+  {
+   "fn": "lever_class",
+   "args": [
+    5,
+    0,
+    10
+   ],
+   "want": 1
+  },
+  {
+   "fn": "lever_class",
+   "args": [
+    0,
+    5,
+    10
+   ],
+   "want": 2
+  },
+  {
+   "fn": "lever_class",
+   "args": [
+    0,
+    10,
+    5
+   ],
+   "want": 3
+  },
+  {
+   "fn": "ramp_ma",
+   "args": [
+    12,
+    3
+   ],
+   "want": 4
+  },
+  {
+   "fn": "ramp_ma",
+   "args": [
+    10,
+    5
+   ],
+   "want": 2
+  },
+  {
+   "fn": "ramp_effort",
+   "args": [
+    20,
+    12,
+    3
+   ],
+   "want": 5
+  },
+  {
+   "fn": "ramp_effort",
+   "args": [
+    12,
+    6,
+    2
+   ],
+   "want": 4
+  },
+  {
+   "fn": "wedge_ma",
+   "args": [
+    6,
+    2
+   ],
+   "want": 3
+  },
+  {
+   "fn": "wedge_ma",
+   "args": [
+    8,
+    2
+   ],
+   "want": 4
+  },
+  {
+   "fn": "screw_turns",
+   "args": [
+    8,
+    2
+   ],
+   "want": 4
+  },
+  {
+   "fn": "screw_turns",
+   "args": [
+    12,
+    3
+   ],
+   "want": 4
+  },
+  {
+   "fn": "wheel_axle_ma",
+   "args": [
+    6,
+    2
+   ],
+   "want": 3
+  },
+  {
+   "fn": "wheel_axle_ma",
+   "args": [
+    12,
+    3
+   ],
+   "want": 4
+  },
+  {
+   "fn": "pulley_effort",
+   "args": [
+    12,
+    4
+   ],
+   "want": 3
+  },
+  {
+   "fn": "pulley_effort",
+   "args": [
+    18,
+    3
+   ],
+   "want": 6
+  },
+  {
+   "fn": "pulley_rope",
+   "args": [
+    3,
+    2
+   ],
+   "want": 6
+  },
+  {
+   "fn": "pulley_rope",
+   "args": [
+    4,
+    3
+   ],
+   "want": 12
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "station",
+   "seed": 1,
+   "ids": [
+    "I24",
+    "I38",
+    "I05",
+    "I32",
+    "I16",
+    "C161",
+    "C57",
+    "C163",
+    "C151",
+    "C85"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0
+   ],
+   "score": {
+    "identify": 1,
+    "concept": 2,
+    "total": 3
+   }
+  },
+  {
+   "kind": "identify",
+   "seed": 1,
+   "n": 10,
+   "ids": [
+    "I24",
+    "I38",
+    "I05",
+    "I32",
+    "I16",
+    "I29",
+    "I10",
+    "I53",
+    "I11",
+    "I21"
+   ]
+  },
+  {
+   "kind": "station",
+   "seed": 2,
+   "ids": [
+    "I12",
+    "I41",
+    "I06",
+    "I49",
+    "I26",
+    "C133",
+    "C158",
+    "C71",
+    "C91",
+    "C151"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0
+   ],
+   "score": {
+    "identify": 1,
+    "concept": 6,
+    "total": 7
+   }
+  },
+  {
+   "kind": "identify",
+   "seed": 2,
+   "n": 10,
+   "ids": [
+    "I12",
+    "I41",
+    "I06",
+    "I49",
+    "I26",
+    "I43",
+    "I56",
+    "I25",
+    "I15",
+    "I33"
+   ]
+  },
+  {
+   "kind": "station",
+   "seed": 7,
+   "ids": [
+    "I42",
+    "I52",
+    "I55",
+    "I03",
+    "I53",
+    "C101",
+    "C46",
+    "C153",
+    "C174",
+    "C175"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0
+   ],
+   "score": {
+    "identify": 1,
+    "concept": 4,
+    "total": 5
+   }
+  },
+  {
+   "kind": "identify",
+   "seed": 7,
+   "n": 10,
+   "ids": [
+    "I42",
+    "I52",
+    "I55",
+    "I03",
+    "I53",
+    "I20",
+    "I34",
+    "I17",
+    "I27",
+    "I44"
+   ]
+  },
+  {
+   "kind": "station",
+   "seed": 42,
+   "ids": [
+    "I11",
+    "I45",
+    "I08",
+    "I21",
+    "I36",
+    "C110",
+    "C04",
+    "C44",
+    "C75",
+    "C148"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0
+   ],
+   "score": {
+    "identify": 2,
+    "concept": 0,
+    "total": 2
+   }
+  },
+  {
+   "kind": "identify",
+   "seed": 42,
+   "n": 10,
+   "ids": [
+    "I11",
+    "I45",
+    "I08",
+    "I21",
+    "I36",
+    "I50",
+    "I14",
+    "I44",
+    "I56",
+    "I30"
+   ]
+  },
+  {
+   "kind": "station",
+   "seed": 12345,
+   "ids": [
+    "I12",
+    "I26",
+    "I20",
+    "I35",
+    "I42",
+    "C133",
+    "C118",
+    "C06",
+    "C146",
+    "C105"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0
+   ],
+   "score": {
+    "identify": 0,
+    "concept": 4,
+    "total": 4
+   }
+  },
+  {
+   "kind": "identify",
+   "seed": 12345,
+   "n": 10,
+   "ids": [
+    "I12",
+    "I26",
+    "I20",
+    "I35",
+    "I42",
+    "I45",
+    "I28",
+    "I01",
+    "I06",
+    "I31"
+   ]
+  },
+  {
+   "kind": "station",
+   "seed": 987654321,
+   "ids": [
+    "I27",
+    "I46",
+    "I15",
+    "I21",
+    "I41",
+    "C18",
+    "C47",
+    "C92",
+    "C05",
+    "C114"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0
+   ],
+   "score": {
+    "identify": 1,
+    "concept": 4,
+    "total": 5
+   }
+  },
+  {
+   "kind": "identify",
+   "seed": 987654321,
+   "n": 10,
+   "ids": [
+    "I27",
+    "I46",
+    "I15",
+    "I21",
+    "I41",
+    "I32",
+    "I26",
+    "I16",
+    "I43",
+    "I03"
+   ]
+  }
+ ]
+}

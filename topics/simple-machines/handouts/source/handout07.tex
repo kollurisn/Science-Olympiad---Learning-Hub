@@ -1,0 +1,176 @@
+\documentclass[nobib]{tufte-handout}
+\usepackage{sciencehandout}
+\title{Pulling Rope the Easy Way}
+\handoutauthor
+\date{Simple Machines \textperiodcentered{} Handout 7}
+
+\begin{document}
+\maketitle
+\gearlogo
+
+\begin{abstract}
+\noindent A pulley is a wheel with a rope. One pulley changes the direction of a pull. Two or more can make a heavy load feel light. All you have to do is count the ropes.
+\end{abstract}
+
+\begin{guess}
+A flag is pulled up a flagpole with a rope that runs over one wheel at the top. Does the wheel make the pull easier?\par\smallskip
+\textbf{(a)}\ Yes, a lot easier\par \textbf{(b)}\ No, it only changes the direction\par \textbf{(c)}\ It makes it harder\par\smallskip
+\textit{The answer is in the section ``Fixed and movable pulleys.''}
+\end{guess}
+
+\needspace{8\baselineskip}\section{Fixed and movable pulleys}
+
+\newthought{A pulley} is a wheel with a groove for a rope. The rope runs around the wheel.\word{Pulley}{A grooved wheel that a rope runs over.}
+
+\noindent A \textbf{fixed pulley} is attached to something that does not move, like the top of a flagpole. When you pull the rope down, the load goes up. A fixed pulley changes the \emph{direction} of your pull. It does not make the pull smaller. So the answer to the Guess first is \textbf{(b)}.
+
+\noindent A \textbf{movable pulley} moves with the load. The rope goes down around it and back up, so \emph{two} ropes hold up the load. Each rope carries half of the weight.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=1.25cm,y=1.25cm]
+% ---- fixed pulley ----
+\draw[gnd,line width=3pt] (-0.4,3.4) -- (2.2,3.4);
+\draw[thick] (0.9,3.4) -- (0.9,3.2);
+\draw[thick,fill=white] (0.9,2.9) circle (0.3);
+\draw[very thick,color=ink] (0.6,2.9) -- (0.6,0.95);
+\draw[very thick,color=ink] (0.6,2.9) arc (180:0:0.3);
+\draw[very thick,color=ink] (1.2,2.9) -- (1.2,0.9);
+\node[crate,minimum width=0.8cm,minimum height=0.6cm,anchor=south] at (0.6,0.35) {};
+\draw[efarrow] (1.2,1.9) -- (1.2,0.9);
+\node[lbl,align=center,anchor=north] at (0.9,-0.1) {\textbf{Fixed}\\1 strand\\MA 1};
+% ---- movable pulley ----
+\begin{scope}[xshift=3.8cm]
+\draw[gnd,line width=3pt] (-0.4,3.4) -- (3.0,3.4);
+\draw[thick] (1.6,3.4) -- (1.6,3.2);
+\draw[thick,fill=white] (1.6,2.9) circle (0.4);
+\draw[very thick,color=ink] (0.4,3.4) -- (0.4,1.9);
+\draw[very thick,color=ink] (0.4,1.9) arc (180:360:0.4);
+\draw[very thick,color=ink] (1.2,1.9) -- (1.2,2.9);
+\draw[very thick,color=ink] (1.2,2.9) arc (180:0:0.4);
+\draw[very thick,color=ink] (2.0,2.9) -- (2.0,1.0);
+\draw[thick,fill=white] (0.8,1.9) circle (0.4);
+\draw[thick] (0.8,1.5) -- (0.8,1.15);
+\node[crate,minimum width=0.8cm,minimum height=0.6cm,anchor=south] at (0.8,0.55) {};
+\draw[efarrow] (2.0,1.9) -- (2.0,1.0);
+\node[lbl,align=center,anchor=north] at (1.3,-0.1) {\textbf{Movable}\\2 strands\\MA 2};
+\end{scope}
+\end{tikzpicture}
+\caption{Left: a fixed pulley. Right: a movable pulley with a fixed pulley to change the direction of the pull.}
+\end{figure}
+
+\needspace{8\baselineskip}\section{Count the ropes}
+
+\newthought{A simple rule} tells you the mechanical advantage of a pulley setup:
+
+\begin{center}
+\textbf{MA} $=$ number of rope strands holding up the load
+\end{center}
+
+\noindent Count the strands that touch the \emph{moving} part, the load or the movable pulley. A fixed pulley that only changes the direction of the rope does not add a strand.
+
+\noindent Now think about 20 pounds held up by 4 strands. Each strand carries a share, so the effort is $20 \div 4 = 5$ pounds. To lift the load 3 feet, \emph{each} of the 4 strands must get 3 feet longer, so you pull $4 \times 3 = 12$ feet of rope.
+
+\begin{center}\small
+\begin{tabular}{rrr}
+\toprule
+\textbf{Strands} & \textbf{Pull for a 12-pound load} & \textbf{Rope pulled to lift 2 feet} \\
+\midrule
+1 & 12 pounds & 2 feet \\
+2 & 6 pounds & 4 feet \\
+3 & 4 pounds & 6 feet \\
+4 & 3 pounds & 8 feet \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{keyidea}
+More strands, less pull, but more rope. The trade is the same one: you pull with a smaller force over a longer distance.
+\end{keyidea}
+
+\begin{handsfact}
+At one Olympiad station you may see a frame with two or more pulleys. Count the strands that hold up the load. Do not call a pulley a wheel and axle unless the object also has a separate wheel and axle.
+\end{handsfact}
+
+\needspace{8\baselineskip}\section{Words to know}
+
+\begin{center}\small
+\begin{tabular}{p{3.3cm}p{6.2cm}}
+\toprule
+\textbf{Pulley} & A grooved wheel with a rope. \\
+\textbf{Fixed pulley} & Attached to something that does not move. \\
+\textbf{Movable pulley} & Moves up with the load. \\
+\textbf{Strand} & One piece of rope holding the load. \\
+\textbf{Direction} & Which way the force pushes or pulls. \\
+\textbf{MA} & Equals the number of supporting strands (ideal). \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\needspace{8\baselineskip}\section{More examples, step by step}
+
+\noindent Read each example slowly. Cover the answer with your hand and try it first.
+
+\noindent\textbf{Example 1.} \textbf{A fixed pulley.} A flagpole pulley lets you pull down to raise a flag. 10 pounds of pull lifts 10 pounds. MA is 1. It only changes direction.\par\smallskip
+
+\noindent\textbf{Example 2.} \textbf{Count the strands.} A movable pulley has 3 strands holding the load. MA $= 3$. A 5-pound pull lifts $5 \times 3 = 15$ pounds.\par\smallskip
+
+\noindent\textbf{Example 3.} \textbf{Find the effort.} A load of 12 pounds hangs from 4 strands. Force In $= 12 \div 4 = 3$ pounds.\par\smallskip
+
+\noindent\textbf{Example 4.} \textbf{The rope trade.} With 3 strands, raising the load 2 feet needs $3 \times 2 = 6$ feet of rope pulled.\par\smallskip
+
+\begin{handsfact}[Mistakes to avoid]
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item Giving a fixed pulley an MA greater than 1. It only changes direction.
+  \item Counting the end you pull. Count only the strands that hold up the load.
+  \item Calling a pulley a wheel and axle. They are different at the event unless there is also a separate wheel and axle.
+\end{itemize}
+\end{handsfact}
+
+\needspace{13\baselineskip}
+\begin{tryit}
+\textbf{You need:} a spool or a round cup lid, a pencil, string, a small bag of coins, a doorknob or a chair back.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+  \item Slide the pencil through the spool and rest the pencil's ends on two chair backs. The spool is a fixed pulley. Run the string over it.
+  \item Tie the bag of coins to one end. Pull the other end down. The bag goes up. Is it easier than lifting by hand?
+  \item Now make a movable pulley. Tie one end of a string to the chair back. Run the string under a second spool that holds the bag of coins, then pull the free end up. Count the strands that touch the second spool.
+  \item \textbf{What to notice:} with two strands, the pull is half as big, and you pull twice as much string.
+\end{enumerate}
+\end{tryit}
+
+\vspace{6pt}
+\needspace{15\baselineskip}
+\begin{checkyourself}
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item Four rope strands hold up a 20-pound load. The pull needed is \textbf{(a)} 4 pounds \enskip \textbf{(b)} 5 pounds \enskip \textbf{(c)} 20 pounds.
+  \item Four strands lift a load 3 feet. How much rope do you pull? \textbf{(a)} 3 feet \enskip \textbf{(b)} 7 feet \enskip \textbf{(c)} 12 feet
+  \item A single fixed pulley, like a flagpole's, changes the \textbf{(a)} direction of the force \enskip \textbf{(b)} size of the force \enskip \textbf{(c)} distance only.
+  \item A rope runs over a wheel at the top of a flagpole. Is it a pulley, a screw or an inclined plane?
+\end{enumerate}
+\end{checkyourself}
+
+\vspace{6pt}
+\noindent{\small\textbf{Answers:} \emph{Guess first:} (b). \enskip 1.~(b), $20 \div 4 = 5$. \enskip 2.~(c), $4 \times 3 = 12$. \enskip 3.~(a). \enskip 4.~A pulley.}
+
+\needspace{14\baselineskip}
+\begin{checkyourself}[More practice]
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item What is the MA of a fixed pulley?
+  \item Two strands hold a 10-pound load. What effort?
+  \item 4 strands, and you pull with 3 pounds. What load?
+  \item 3 strands. The load rises 2 feet. How much rope do you pull?
+  \item What is the benefit of a fixed pulley?
+  \item A flagpole uses which simple machine?
+\end{enumerate}
+\end{checkyourself}
+
+\vspace{6pt}
+\noindent{\small\textbf{Answers to more practice:} 1.~1. \enskip 2.~5 pounds. \enskip 3.~12 pounds. \enskip 4.~6 feet. \enskip 5.~It changes the direction of the pull. \enskip 6.~A pulley.}
+
+\vspace{4pt}
+\noindent{\small\textbf{Play next:} Ramp and Pulley Lab.}
+
+\vspace{6pt}
+\noindent{\footnotesize\color{gray}Simple Machines handout series. Questions written for practice for the Elementary Science Olympiad.}
+
+\end{document}

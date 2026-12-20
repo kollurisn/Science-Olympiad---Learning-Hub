@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ramp and Pulley Lab</title><link rel="stylesheet" href="../../../web/style.css"></head>
+<body>
+<main class="wrap" id="main"><p>Loading...</p></main>
+<script type="module">
+import { $, el, mountHeader, mountFooter, starHtml, award, getStars, fmt } from '../../../web/app.js';
+import { loadEngine } from '../../../web/engine.js';
+mountHeader({ title: 'Ramp and Pulley Lab', backHref: '../index.html', backLabel: 'Simple Machines' });
+const main = $('#main');
+const engine = await loadEngine();
+mountFooter(engine);
+
+main.innerHTML = `
+<div class="tabs" role="tablist"><button data-t="ramp" class="on">Ramp</button><button data-t="pulley">Pulley</button><button data-t="chal">Challenges</button></div>
+<div id="panel"></div>`;
+const panel = $('#panel');
+const slider = (id, label, min, max, step, val) => `<label class="sl" for="${id}">${label}: <b id="${id}v">${val}</b></label><input id="${id}" type="range" min="${min}" max="${max}" step="${step}" value="${val}">`;
+const bind = (ids, f) => ids.forEach((id) => { const n = $('#' + id); n.addEventListener('input', () => { $('#' + id + 'v').textContent = n.value; f(); }); });
+const val = (id) => Number($('#' + id).value);
+
+function rampSvg(L, h) {
+  const W = 520, H = 190, sx = 36, sy = 36; // scale: feet to pixels
+  const w = Math.min(W - 60, Math.sqrt(Math.max(L * L - h * h, 1)) * sx), ph = h * sy;
+  const x0 = 30, y0 = 160;
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="A ramp ${L} feet long lifting ${h} feet">
+    <polygon points="${x0},${y0} ${x0 + w},${y0} ${x0 + w},${y0 - ph}" fill="#C98E4E" stroke="#8a5b24"/>
+    <rect x="${x0 + w + 2}" y="${y0 - ph - 6}" width="36" height="${ph + 6}" fill="#cfd9db"/>
+    <rect x="${x0 + w * 0.45 - 12}" y="${y0 - ph * 0.45 - 26}" width="26" height="22" fill="#D9822B" transform="rotate(${-Math.atan2(ph, w) * 180 / Math.PI} ${x0 + w * 0.45} ${y0 - ph * 0.45})"/>
+    <text x="${x0 + w / 2 - 20}" y="${y0 - ph / 2 + 36}" font-size="16" fill="#1d2b2e" transform="rotate(${-Math.atan2(ph, w) * 180 / Math.PI} ${x0 + w / 2} ${y0 - ph / 2})">length ${L} ft</text>
+    <text x="${x0 + w + 44}" y="${y0 - ph / 2}" font-size="16" fill="#1d2b2e">height ${h} ft</text></svg>`;
+}
+function pulleySvg(s, rise) {
+  const W = 520, H = 190, x0 = 160, gap = 24;
+  const lines = Array.from({ length: s }, (_, k) => `<line x1="${x0 + k * gap + 10}" y1="22" x2="${x0 + k * gap + 10}" y2="104" stroke="#1d2b2e" stroke-width="3"/>`).join('');
+  const bw = Math.max(70, s * gap + 14);
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${s} rope strands hold the load">
+    <rect x="${x0 - 20}" y="10" width="${s * gap + 50}" height="12" fill="#6b7f83"/>${lines}
+    <rect x="${x0 - 4}" y="104" width="${bw}" height="22" rx="4" fill="#2B6CB0"/>
+    <rect x="${x0 + bw / 2 - 28}" y="126" width="56" height="42" rx="4" fill="#D9822B"/><text x="${x0 + bw / 2}" y="152" text-anchor="middle" fill="#fff" font-weight="700" font-size="16">load</text>
+    <text x="${x0 + s * gap + 50}" y="70" font-size="16" fill="#1d2b2e">${s} strand${s > 1 ? 's' : ''} hold the load</text></svg>`;
+}
+function ramp() {
+  panel.innerHTML = `<div class="card"><h2>Ramp</h2>${slider('len', 'Ramp length (feet)', 2, 12, 1, 6)}${slider('ht', 'Height (feet)', 1, 4, 1, 2)}${slider('ld', 'Load (pounds)', 6, 30, 6, 12)}</div><div id="svg"></div><div class="card" id="out"></div>
+  <p class="note">Try making the ramp longer. What happens to the push? What happens to how far you push?</p>`;
+  const upd = () => {
+    const L = val('len'), h = val('ht'), ld = val('ld');
+    const ma = engine.ramp_ma(L, h), push = engine.ramp_effort(ld, L, h);
+    $('#svg').innerHTML = rampSvg(L, h);
+    $('#out').innerHTML = `Mechanical advantage = length ÷ height = ${L} ÷ ${h} = <b>${fmt(ma)}</b><br>Push needed = <b>${fmt(push)} lb</b><br>Work out (load × height) = ${ld} × ${h} = <b>${fmt(engine.work(ld, h))}</b><br>Work in (push × length) = ${fmt(push)} × ${L} = <b>${fmt(engine.work(push, L))}</b> <span class="pill">equal</span>`;
+  };
+  bind(['len', 'ht', 'ld'], upd); upd();
+}
+function pulley() {
+  panel.innerHTML = `<div class="card"><h2>Pulley</h2>${slider('st', 'Strands holding the load', 1, 6, 1, 2)}${slider('pl', 'Load (pounds)', 6, 36, 6, 12)}${slider('rs', 'Raise the load (feet)', 1, 4, 1, 2)}</div><div id="svg"></div><div class="card" id="out"></div>
+  <p class="note">More strands means less pull, but you pull more rope.</p>`;
+  const upd = () => {
+    const s = val('st'), ld = val('pl'), r = val('rs');
+    const e = engine.pulley_effort(ld, s), rope = engine.pulley_rope(s, r);
+    $('#svg').innerHTML = pulleySvg(s, r);
+    $('#out').innerHTML = `Pull needed = load ÷ strands = ${ld} ÷ ${s} = <b>${fmt(e)} lb</b><br>Rope you pull = strands × rise = ${s} × ${r} = <b>${rope} ft</b><br>Work out = ${ld} × ${r} = <b>${engine.work(ld, r)}</b>, work in = ${fmt(e)} × ${rope} = <b>${fmt(engine.work(e, rope))}</b> <span class="pill">equal</span>`;
+  };
+  bind(['st', 'pl', 'rs'], upd); upd();
+}
+const CH = [
+  { type: 'ramp', text: 'A 12 lb box must go up 2 ft. Choose a ramp length so the push is exactly 4 lb.', load: 12, h: 2, push: 4, min: 2, max: 12 },
+  { type: 'ramp', text: 'Lift a box up 2 ft. Choose a ramp length so the mechanical advantage is exactly 5.', load: 12, h: 2, ma: 5, min: 2, max: 12 },
+  { type: 'ramp', text: 'A 30 lb box must go up 2 ft. Choose a ramp length so the push is exactly 5 lb.', load: 30, h: 2, push: 5, min: 2, max: 12 },
+  { type: 'pulley', text: 'Lift an 18 lb load. Choose the number of strands so the pull is exactly 6 lb.', load: 18, pull: 6, min: 1, max: 6 },
+  { type: 'pulley', text: 'Lift a 24 lb load. Choose the number of strands so the pull is exactly 4 lb.', load: 24, pull: 4, min: 1, max: 6 },
+];
+const solved = new Set();
+function chal() {
+  panel.innerHTML = `<div class="card"><h2>Challenges</h2><p class="note">Solve all five. Solved: <b id="cs">${solved.size}</b> of ${CH.length} ${starHtml(getStars('lab'))}</p></div><div id="cl"></div>`;
+  CH.forEach((c, n) => {
+    const box = el('div', { className: 'card' }, `<p><b>${n + 1}.</b> ${c.text}</p>`);
+    const id = 'c' + n;
+    box.insertAdjacentHTML('beforeend', slider(id, c.type === 'ramp' ? 'Ramp length (feet)' : 'Strands', c.min, c.max, 1, c.min));
+    const live = el('p', { className: 'note' }, ''); const msg = el('div', { className: 'msg' }, solved.has(n) ? '<b style="color:#2f8f4e">Solved!</b>' : '');
+    const b = el('button', { className: 'btn' }, 'Check');
+    const show = () => { const v = val(id); live.innerHTML = c.type === 'ramp' ? `Length ${v} ft: push = ${fmt(engine.ramp_effort(c.load, v, c.h))} lb, mechanical advantage = ${fmt(engine.ramp_ma(v, c.h))}` : `${v} strand${v > 1 ? 's' : ''}: pull = ${fmt(engine.pulley_effort(c.load, v))} lb`; };
+    box.append(live, b, msg); $('#cl').append(box);
+    box.querySelector('input').addEventListener('input', () => { $('#' + id + 'v').textContent = val(id); show(); });
+    b.addEventListener('click', () => {
+      const v = val(id);
+      const got = c.type === 'ramp' ? (c.ma !== undefined ? engine.ramp_ma(v, c.h) - c.ma : engine.ramp_effort(c.load, v, c.h) - c.push) : engine.pulley_effort(c.load, v) - c.pull;
+      if (Math.abs(got) < 1e-9) { solved.add(n); msg.innerHTML = '<b style="color:#2f8f4e">Solved!</b>'; award('lab', engine.stars_for(solved.size, CH.length)); $('#cs').textContent = solved.size; }
+      else msg.innerHTML = '<b style="color:#c0392b">Not yet.</b> Look at the numbers above and try again.';
+    });
+    show();
+  });
+}
+const tabs = { ramp, pulley, chal };
+main.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => {
+  main.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('on', x === b)); tabs[b.dataset.t]();
+}));
+ramp();
+</script></body></html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lever Balance</title><link rel="stylesheet" href="../../../web/style.css"></head>
+<body>
+<main class="wrap" id="main"><p>Loading...</p></main>
+<script type="module">
+import { $, el, mountHeader, mountFooter, starHtml, award, getStars, fmt } from '../../../web/app.js';
+import { loadEngine } from '../../../web/engine.js';
+mountHeader({ title: 'Lever Balance', backHref: '../index.html', backLabel: 'Simple Machines' });
+const main = $('#main');
+const engine = await loadEngine();
+mountFooter(engine);
+// load is on the left. fixed: which of the effort's weight / distance is locked. null = free.
+const LEVELS = [
+  { load: 6, la: 2, w: 2, d: null, tip: 'Slide the 2-pound effort until the beam balances.' },
+  { load: 8, la: 1, w: null, d: 4, tip: 'The effort sits 4 steps away. How heavy must it be?' },
+  { load: 4, la: 3, w: 2, d: null, tip: 'Load times load arm equals effort times effort arm.' },
+  { load: 9, la: 2, w: null, d: 6, tip: 'Find the effort that balances the 9-pound load.' },
+  { load: 12, la: 1, w: 3, d: null, tip: 'A 3-pound effort lifts a 12-pound load. Where does it sit?' },
+  { load: 10, la: 3, w: null, d: null, tip: 'Both are free. Find any weight and place that balances.' },
+];
+const X0 = 320, STEP = 46, MAXD = 6;
+let lv = 0, tries = 0, pts = 0, w, d;
+
+function level() {
+  const L = LEVELS[lv];
+  w = L.w ?? 1; d = L.d ?? 1; tries = 0;
+  main.innerHTML = '';
+  main.append(el('div', { className: 'row' }, `<span class="kind">Level ${lv + 1} of ${LEVELS.length}</span><span class="pill">Best: ${starHtml(getStars('lever'))}</span>`));
+  main.append(el('p', {}, L.tip));
+  const svg = el('div', {}, '');
+  main.append(svg);
+  const ctl = el('div', { className: 'card' });
+  const mkStep = (label, get, set, min, max, locked, unit) => {
+    const row = el('div', { className: 'row step' }, `<b class="stl">${label}</b>`);
+    const minus = el('button', { className: 'btn alt', disabled: locked, ariaLabel: 'less ' + label }, '−');
+    const val = el('span', { className: 'pill' }, '');
+    const plus = el('button', { className: 'btn alt', disabled: locked, ariaLabel: 'more ' + label }, '+');
+    const upd = () => { val.textContent = get() + ' ' + (get() === 1 && unit === 'steps' ? 'step' : unit) + (locked ? ' (fixed)' : ''); };
+    minus.addEventListener('click', () => { set(Math.max(min, get() - 1)); upd(); draw(); });
+    plus.addEventListener('click', () => { set(Math.min(max, get() + 1)); upd(); draw(); });
+    upd(); row.append(minus, val, plus); return row;
+  };
+  ctl.append(mkStep('Effort weight', () => w, (v) => { w = v; }, 1, 12, L.w !== null, 'lb'));
+  ctl.append(mkStep('Effort distance', () => d, (v) => { d = v; }, 1, MAXD, L.d !== null, 'steps'));
+  const info = el('p', { className: 'note' }, '');
+  const msg = el('div', { className: 'msg', ariaLive: 'polite' });
+  const check = el('button', { className: 'btn' }, 'Check balance');
+  const next = el('button', { className: 'btn', hidden: true }, lv + 1 < LEVELS.length ? 'Next level' : 'Finish');
+  ctl.append(info);
+  main.append(ctl, msg, check, ' ', next);
+
+  function draw() {
+    const tilt = engine.lever_tilt(L.load, L.la, w, d);
+    const ang = Math.max(-12, Math.min(12, tilt * 0.8));
+    const lx = X0 - L.la * STEP, ex = X0 + d * STEP;
+    const ticks = Array.from({ length: 13 }, (_, k) => { const x = X0 + (k - 6) * STEP; return `<line x1="${x}" y1="196" x2="${x}" y2="206" stroke="#1d2b2e"/>${k !== 6 ? `<text x="${x}" y="224" font-size="13" text-anchor="middle" fill="#4b6166">${Math.abs(k - 6)}</text>` : ''}`; }).join('');
+    svg.innerHTML = `<svg viewBox="0 0 640 300" width="100%" role="img" aria-label="A lever. The load is ${L.load} pounds at ${L.la} steps. The effort is ${w} pounds at ${d} steps.">
+      <polygon points="${X0},210 ${X0 - 22},260 ${X0 + 22},260" fill="#6b7f83"/>
+      <rect x="40" y="260" width="560" height="8" fill="#cfd9db"/>
+      <g transform="rotate(${-ang} ${X0} 200)" style="transition:transform .4s">
+        <rect x="${X0 - 6 * STEP - 12}" y="190" width="${12 * STEP + 24}" height="12" rx="3" fill="#C98E4E"/>
+        ${ticks}
+        <rect x="${lx - 24}" y="${190 - 46}" width="48" height="46" rx="4" fill="#D9822B"/><text x="${lx}" y="${190 - 17}" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">${L.load} lb</text>
+        <rect x="${ex - 24}" y="${190 - 46}" width="48" height="46" rx="4" fill="#2B6CB0"/><text x="${ex}" y="${190 - 17}" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">${w} lb</text>
+      </g>
+      <text x="${X0}" y="285" text-anchor="middle" font-size="14" fill="#4b6166">fulcrum</text>
+      <text x="80" y="40" font-size="16" fill="#D9822B" font-weight="700">Load</text>
+      <text x="560" y="40" font-size="16" fill="#2B6CB0" font-weight="700" text-anchor="end">Effort</text>
+    </svg>`;
+    info.innerHTML = `Load ${L.load} × ${L.la} = <b>${L.load * L.la}</b> &nbsp; Effort ${w} × ${d} = <b>${w * d}</b> &nbsp; Mechanical advantage (effort arm ÷ load arm) = <b>${fmt(engine.lever_ma(d, L.la))}</b>`;
+  }
+  check.addEventListener('click', () => {
+    tries++;
+    if (engine.lever_balances(L.load, L.la, w, d)) {
+      const s = tries === 1 ? 3 : tries === 2 ? 2 : 1;
+      pts += s;
+      msg.innerHTML = `<b style="color:#2f8f4e">Balanced!</b> ${L.load} × ${L.la} = ${w} × ${d}. ${starHtml(s)}`;
+      check.disabled = true; next.hidden = false; next.focus();
+    } else {
+      const t = engine.lever_tilt(L.load, L.la, w, d);
+      msg.innerHTML = `<b style="color:#c0392b">Not yet.</b> The ${t > 0 ? 'load' : 'effort'} side is heavier. Try again.`;
+    }
+  });
+  next.addEventListener('click', () => { lv++; lv < LEVELS.length ? level() : finish(); });
+  draw();
+}
+function finish() {
+  const max = LEVELS.length * 3;
+  const stars = engine.stars_for(pts, max);
+  award('lever', stars);
+  main.innerHTML = `<div class="card"><h2>All levels done!</h2><p>You earned <b>${pts}</b> of ${max} points.</p><p>${starHtml(stars)}</p><p class="note">Balance on the first try to earn the most points.</p></div>`;
+  const again = el('button', { className: 'btn' }, 'Play again');
+  again.addEventListener('click', () => { lv = 0; pts = 0; level(); });
+  main.append(again);
+}
+level();
+</script></body></html>

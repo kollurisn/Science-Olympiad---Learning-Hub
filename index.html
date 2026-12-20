@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learning Hub</title><link rel="stylesheet" href="web/style.css"></head>
+<body>
+<main class="wrap">
+<div class="card"><h2>Welcome!</h2><p>Read, play and practice. Pick a topic. Type a first name or nickname at the top to save your stars on this device.</p></div>
+<div class="grid" id="topics"></div>
+</main>
+<script type="module">
+import { mountHeader, mountFooter, el, $ } from './web/app.js';
+mountHeader({ title: 'Learning Hub' });
+const r = await fetch('topics.json'); const data = await r.json();
+for (const t of data.topics) $('#topics').append(el('a', { className: 'tile', href: t.path }, `<b>${t.title}</b><small>${t.blurb}</small>`));
+mountFooter();
+</script></body></html>

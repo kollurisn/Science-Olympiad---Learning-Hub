@@ -1,0 +1,169 @@
+\documentclass[nobib]{tufte-handout}
+\usepackage{sciencehandout}
+\title{The Screw}
+\handoutauthor
+\date{Simple Machines \textperiodcentered{} Handout 5}
+
+\begin{document}
+\maketitle
+\gearlogo
+
+\begin{abstract}
+\noindent A screw turns a small twist into a strong push. This handout shows why a jar lid, a light bulb and a bolt all work the same way.
+\end{abstract}
+
+\begin{guess}
+Two screws are the same size. One has threads close together. The other has threads far apart. Which is easier to turn?\par\smallskip
+\textbf{(a)}\ Threads far apart\par \textbf{(b)}\ Threads close together\par \textbf{(c)}\ They are the same\par\smallskip
+\textit{The answer is in the section ``Turns and distance.''}
+\end{guess}
+
+\needspace{8\baselineskip}\section{Threads that go around}
+
+\newthought{A screw} is a post with a spiral ridge around it. The ridge is called the \textbf{thread}.\word{Thread}{The spiral ridge that winds around a screw.} When you turn a screw, the thread pulls it forward into the wood, or into the nut.
+
+\noindent You can find screws everywhere: a jar lid, a bottle cap, a light bulb, a bolt and nut, a desk lamp, a vise.
+
+\begin{handsfact}
+Some books say a screw is a ramp wrapped around a post. In the Science Olympiad the screw is its own machine. If an object is a screw, choose \emph{screw}, not inclined plane. (A pointy wood screw may also count as a wedge at its tip, so look at the point.)
+\end{handsfact}
+
+\needspace{8\baselineskip}\section{Turns and distance}
+
+\newthought{Each time you turn a screw} one full circle, it moves forward by the distance between two threads. We call this the \textbf{thread spacing}.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=1cm,y=0.72cm]
+% close threads
+\begin{scope}
+\fill[fulcc!15] (0,0) rectangle (1.2,4);
+\draw[thick,color=fulcc] (0,0) rectangle (1.2,4);
+\foreach \y in {0.2,0.4,...,3.7}{\draw[thick,color=fulcc] (0,\y) -- (1.2,\y+0.1);}
+\fill[fulcc] (-0.4,4) rectangle (1.6,4.4);
+\node[lbl,align=center,anchor=north] at (0.6,-0.2) {\textbf{Close threads}\\more turns,\\easier to turn};
+\end{scope}
+% wide threads
+\begin{scope}[xshift=4.2cm]
+\fill[fulcc!15] (0,0) rectangle (1.2,4);
+\draw[thick,color=fulcc] (0,0) rectangle (1.2,4);
+\foreach \y in {0.4,0.9,...,3.6}{\draw[thick,color=fulcc] (0,\y) -- (1.2,\y+0.25);}
+\fill[fulcc] (-0.4,4) rectangle (1.6,4.4);
+\node[lbl,align=center,anchor=north] at (0.6,-0.2) {\textbf{Wide threads}\\fewer turns,\\harder to turn};
+\draw[dashed,color=effortc] (1.2,2.15) -- (2.1,2.15);
+\draw[dashed,color=effortc] (1.2,2.65) -- (2.1,2.65);
+\draw[<->,thick,color=effortc] (1.9,2.15) -- (1.9,2.65);
+\node[elbl,anchor=west] at (2.0,2.4) {spacing};
+\end{scope}
+\end{tikzpicture}
+\caption{Same size, different thread spacing.}
+\end{figure}
+
+\noindent Suppose a screw has to move forward 10 mm:
+
+\begin{center}\small
+\begin{tabular}{rrl}
+\toprule
+\textbf{Thread spacing} & \textbf{Turns needed} & \textbf{Feels like} \\
+\midrule
+5 mm & $10 \div 5 = 2$ turns & fast, but hard to turn \\
+2 mm & $10 \div 2 = 5$ turns & medium \\
+1 mm & $10 \div 1 = 10$ turns & slow, but easy to turn \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent Close threads mean a gentle spiral. A gentle spiral, like a long gentle ramp, needs a smaller push for each turn. So the answer to the Guess first is \textbf{(b)}.
+
+\begin{keyidea}
+More turns, less push. A screw with close threads takes more turns to go the same distance, but each turn is easier.
+\end{keyidea}
+
+\needspace{8\baselineskip}\section{Where screws help us}
+
+\newthought{A screw changes} a small turning push into a strong push forward. That is why a jar lid squeezes tight, and why a vise can hold wood so firmly. The turn is the effort. The strong push along the screw is the load.
+
+\noindent A jar lid is a good example because you can feel the threads inside the lid. Turn it and watch how little the lid moves up with each turn.
+
+\needspace{8\baselineskip}\section{Words to know}
+
+\begin{center}\small
+\begin{tabular}{p{3.3cm}p{6.2cm}}
+\toprule
+\textbf{Screw} & A shaft with a spiral thread. \\
+\textbf{Thread} & The spiral ridge. \\
+\textbf{Spacing} & The distance between neighboring threads. \\
+\textbf{Turn} & One full circle of the screw. \\
+\textbf{Shaft} & The long round part. \\
+\textbf{Head} & The top you turn. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\needspace{8\baselineskip}\section{More examples, step by step}
+
+\noindent Read each example slowly. Cover the answer with your hand and try it first.
+
+\noindent\textbf{Example 1.} \textbf{How many turns?} Threads are 2 mm apart. To go 8 mm into wood you need $8 \div 2 = 4$ turns.\par\smallskip
+
+\noindent\textbf{Example 2.} \textbf{Which is easier?} Screw A has threads 1 mm apart. Screw B has threads 2 mm apart. Both go 10 mm in. A needs 10 turns. B needs 5 turns. A takes more turns but each turn is easier.\par\smallskip
+
+\noindent\textbf{Example 3.} \textbf{A jar lid.} The thread on the jar and the lid is a screw. Turn many times and the lid moves a little each turn.\par\smallskip
+
+\noindent\textbf{Example 4.} \textbf{Where else?} A light bulb, a bolt and nut, a C-clamp and a piano stool all use screws.\par\smallskip
+
+\begin{handsfact}[Mistakes to avoid]
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item Calling a screw an inclined plane. At the event a screw is just a screw.
+  \item Thinking closer threads are harder. Closer threads are easier but need more turns.
+  \item Counting the length of the whole screw, not how far it goes in.
+\end{itemize}
+\end{handsfact}
+
+\needspace{13\baselineskip}
+\begin{tryit}
+\textbf{You need:} a jar with a lid, a marker, a ruler.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+  \item Put a dot on the lid and a dot on the jar, so they line up.
+  \item Unscrew the lid slowly. Count how many full turns it takes until the lid comes off.
+  \item Look at the threads on the jar. Are they close together or far apart?
+  \item \textbf{What to notice:} a lid that takes many turns has close threads. Each turn is gentle, so the lid stays tight even if you do not squeeze hard.
+\end{enumerate}
+\end{tryit}
+
+\vspace{6pt}
+\needspace{15\baselineskip}
+\begin{checkyourself}
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item Threads packed close together mean \textbf{(a)} more turns, less push each turn \enskip \textbf{(b)} fewer turns, more push \enskip \textbf{(c)} no change.
+  \item A jar lid turns along grooves as you close it. It is a \textbf{(a)} screw \enskip \textbf{(b)} wedge \enskip \textbf{(c)} pulley.
+  \item A screw has threads 2 mm apart. How many turns to move it 10 mm?
+  \item Which is easier to turn: a screw with threads 1 mm apart, or 2 mm apart?
+\end{enumerate}
+\end{checkyourself}
+
+\vspace{6pt}
+\noindent{\small\textbf{Answers:} \emph{Guess first:} (b). \enskip 1.~(a). \enskip 2.~(a). \enskip 3.~$10 \div 2 = 5$ turns. \enskip 4.~1 mm apart is easier, because the spiral is gentler.}
+
+\needspace{14\baselineskip}
+\begin{checkyourself}[More practice]
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item Threads are 3 mm apart. A screw goes 12 mm in. How many turns?
+  \item Closer threads: easier or harder to turn?
+  \item Which is a screw? \textbf{(a)} a jar lid \textbf{(b)} a doorstop \textbf{(c)} a playground slide
+  \item True or false: at the event, a screw is also an inclined plane.
+  \item A screw with threads 2 mm apart is turned 5 times. How far does it go in?
+  \item A C-clamp tightens with which simple machine?
+\end{enumerate}
+\end{checkyourself}
+
+\vspace{6pt}
+\noindent{\small\textbf{Answers to more practice:} 1.~4. \enskip 2.~Easier, but more turns. \enskip 3.~(a). \enskip 4.~False. \enskip 5.~10 mm. \enskip 6.~A screw.}
+
+\vspace{4pt}
+\noindent{\small\textbf{Play next:} Ramp and Pulley Lab.}
+
+\vspace{6pt}
+\noindent{\footnotesize\color{gray}Simple Machines handout series. Questions written for practice for the Elementary Science Olympiad.}
+
+\end{document}

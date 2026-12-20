@@ -1,0 +1,170 @@
+\documentclass[nobib]{tufte-handout}
+\usepackage{sciencehandout}
+\title{What Is Work?}
+\handoutauthor
+\date{Simple Machines \textperiodcentered{} Handout 0}
+
+\begin{document}
+\maketitle
+\gearlogo
+
+\begin{abstract}
+\noindent A machine is a tool that makes a job easier. But does it make the job smaller? This handout shows what ``work'' means in science and gives the biggest idea of the whole series.
+\end{abstract}
+
+\begin{guess}
+Does a machine let you do less work?\par\smallskip
+\textbf{(a)}\ Yes, a lot less work\par \textbf{(b)}\ No, the same work but an easier push\par \textbf{(c)}\ It depends on the machine\par\smallskip
+\textit{The answer is in the section ``Machines and work.''}
+\end{guess}
+
+\needspace{8\baselineskip}\section{Work means a force that moves something}
+
+\newthought{In science, work happens} when a force moves something. If you push a box across the floor, you did work. If you push a wall and the wall does not move, you did \emph{no} work, even if you got tired!\word{Force}{A push or a pull.}
+
+Scientists measure work with a short rule:
+
+\begin{center}
+\Large\textbf{Work} $=$ \textbf{Force} $\times$ \textbf{Distance}
+\end{center}
+
+\noindent Force is how hard you push or pull. Distance is how far the thing moves. Here is an example. You lift a 2-pound book up 3 feet.
+
+\begin{center}
+Work $= 2 \text{ pounds} \times 3 \text{ feet} = 6$ foot-pounds
+\end{center}
+\word{Foot-pound}{The work of lifting 1 pound up 1 foot.}
+
+\noindent More force makes more work. More distance makes more work too.
+
+\needspace{8\baselineskip}\section{Machines and work}
+
+\newthought{Imagine you must lift} a 12-pound box up 2 feet. You can do it two ways.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=1.3cm,y=1.3cm]
+% Panel 1: straight up
+\draw[gnd] (0,0) -- (2.2,0);
+\node[crate,dashed,minimum width=0.9cm,minimum height=0.6cm] at (1.2,0.3) {};
+\node[crate,minimum width=0.9cm,minimum height=0.6cm] at (1.2,1.5) {};
+\draw[efarrow] (1.2,0.72) -- (1.2,1.12);
+\draw[<->,thick,color=fulcc] (0.25,0) -- (0.25,1.2) node[midway,left,lbl] {2 ft};
+\node[lbl,align=center,anchor=north] at (1.1,-0.2) {\textbf{Straight up}\\push 12 pounds\\up 2 feet};
+% Panel 2: ramp
+\begin{scope}[xshift=3.3cm]
+\draw[gnd] (0,0) -- (4.2,0);
+\fill[fulcc!20] (0,0) -- (3.39,0) -- (3.39,1.2) -- cycle;
+\draw[very thick,color=fulcc] (0,0) -- (3.39,1.2) -- (3.39,0);
+\begin{scope}[rotate=19.5]
+\node[crate,minimum width=0.9cm,minimum height=0.6cm,anchor=south west] at (1.6,0.05) {};
+\end{scope}
+\draw[efarrow] (0.55,0.95) -- (1.45,1.27);
+\draw[<->,thick,color=fulcc] (3.75,0) -- (3.75,1.2) node[midway,right,lbl] {2 ft};
+\node[lbl,align=center,anchor=north] at (2.0,-0.2) {\textbf{Up a 6-foot ramp}\\push 4 pounds\\along 6 feet};
+\end{scope}
+\end{tikzpicture}
+\caption{The ramp is drawn about to scale. Both ways lift the box 2 feet.}
+\end{figure}
+
+\noindent \textbf{Straight up:} you push 12 pounds for 2 feet. Work $= 12 \times 2 = 24$.
+
+\noindent \textbf{Up the ramp:} you push only 4 pounds, but for 6 feet. Work $= 4 \times 6 = 24$.
+
+\noindent The work is the \emph{same}: 24 and 24! The ramp did not make the job smaller. It gave you a gentler push over a longer trip.
+
+\begin{keyidea}
+A machine does not make work smaller. It changes the push you need. A smaller push means a longer distance. This is the key to every simple machine.
+\end{keyidea}
+
+\needspace{8\baselineskip}\section{Pretend machines are perfect}
+
+\newthought{In real life,} things rub together and waste a little work. This rubbing is called friction.\word{Friction}{Rubbing that slows things down and wastes work.} In the Science Olympiad we pretend there is no friction. A machine like that is called an \textbf{ideal machine}. For an ideal machine:
+
+\begin{center}
+\textbf{Work in} $=$ \textbf{Work out}
+\end{center}
+
+\noindent \emph{Work in} is the work you do. \emph{Work out} is the work the machine does on the load. They match exactly.
+
+\needspace{8\baselineskip}\section{Words to know}
+
+\begin{center}\small
+\begin{tabular}{p{3.3cm}p{6.2cm}}
+\toprule
+\textbf{Force} & A push or a pull. \\
+\textbf{Distance} & How far something moves. \\
+\textbf{Work} & Force times distance, but only when the thing moves. \\
+\textbf{Effort} & The force you put in. Also called Force In. \\
+\textbf{Load} & What the machine moves. Force Out is the force it gives. \\
+\textbf{Ideal machine} & A pretend machine with no friction. The Olympiad uses these. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\needspace{8\baselineskip}\section{More examples, step by step}
+
+\noindent Read each example slowly. Cover the answer with your hand and try it first.
+
+\noindent\textbf{Example 1.} \textbf{Lifting a book.} You lift a 5-pound book up 3 feet to a shelf. Work $= 5 \times 3 = 15$ foot-pounds.\par\smallskip
+
+\noindent\textbf{Example 2.} \textbf{Pushing a wall.} You push a wall with 50 pounds, but the wall does not move. Distance is 0, so work $= 50 \times 0 = 0$. Pushing hard is not the same as doing work.\par\smallskip
+
+\noindent\textbf{Example 3.} \textbf{Holding a bag.} You hold a heavy bag still. It does not move, so no work is done on it. Work happens only while it moves.\par\smallskip
+
+\noindent\textbf{Example 4.} \textbf{A ramp does the same work.} Lifting a 10-pound box straight up 2 feet is $10 \times 2 = 20$. On a ramp you push with only 5 pounds, but you push for 4 feet: $5 \times 4 = 20$. Less force, more distance, same work.\par\smallskip
+
+\begin{handsfact}[Mistakes to avoid]
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item Thinking that pushing hard always means work. If nothing moves, the work is 0.
+  \item Thinking a machine saves work. A machine changes the force or the direction. The work stays the same.
+  \item Mixing up Force In (what you give) and Force Out (what the machine gives the load).
+\end{itemize}
+\end{handsfact}
+
+\needspace{13\baselineskip}
+\begin{tryit}
+\textbf{You need:} a heavy book, a flat board (or stiff cardboard) as a ramp, a rubber band, a ruler.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+  \item Hook the rubber band around the book. Pull the book straight up 1 foot. Ask a helper to measure how long the rubber band stretches.
+  \item Now pull the book up the ramp to the same height. Measure the stretch again.
+  \item \textbf{What to notice:} the rubber band stretched less on the ramp, so the pull was smaller. But you pulled the book much farther!
+\end{enumerate}
+\end{tryit}
+
+\vspace{6pt}
+\needspace{15\baselineskip}
+\begin{checkyourself}
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item Work equals \textbf{(a)} Force $\times$ Distance \enskip \textbf{(b)} Force $+$ Distance \enskip \textbf{(c)} Force $\div$ Distance
+  \item In an ideal machine, the work you put in is \textbf{(a)} smaller than \enskip \textbf{(b)} larger than \enskip \textbf{(c)} equal to \enskip the work the machine does.
+  \item A machine makes your push smaller. The distance you push becomes \textbf{(a)} smaller \enskip \textbf{(b)} the same \enskip \textbf{(c)} larger.
+  \item You push a box with 5 pounds for 4 feet. How much work did you do?
+\end{enumerate}
+\end{checkyourself}
+
+\vspace{6pt}
+\noindent{\small\textbf{Answers:} \emph{Guess first:} (b). \enskip 1.~(a). \enskip 2.~(c). \enskip 3.~(c). \enskip 4.~$5 \times 4 = 20$ foot-pounds.}
+
+\needspace{14\baselineskip}
+\begin{checkyourself}[More practice]
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item A force of 4 pounds moves a box 5 feet. How much work?
+  \item Which one is work? \textbf{(a)} pushing a parked car that stays still \textbf{(b)} lifting a bag onto a shelf \textbf{(c)} holding a heavy bag in place
+  \item An ideal machine takes in 30 foot-pounds of work. How much work comes out?
+  \item You lift a 6-pound load 2 feet, so work is 12. On a ramp you push with 3 pounds. How many feet do you push?
+  \item True or false: an ideal machine makes the work smaller.
+  \item You lift 10 pounds up 1 foot. A machine lets you use 2 pounds. How far do you move your 2-pound effort?
+\end{enumerate}
+\end{checkyourself}
+
+\vspace{6pt}
+\noindent{\small\textbf{Answers to more practice:} 1.~$4\times5=20$ foot-pounds. \enskip 2.~(b). \enskip 3.~30 foot-pounds. \enskip 4.~$12\div3=4$ feet. \enskip 5.~False. Work in equals work out. \enskip 6.~$10\times1=10$, and $10\div2=5$ feet.}
+
+\vspace{4pt}
+\noindent{\small\textbf{Play next:} Ramp and Pulley Lab.}
+
+\vspace{6pt}
+\noindent{\footnotesize\color{gray}Simple Machines handout series. Questions written for practice for the Elementary Science Olympiad.}
+
+\end{document}

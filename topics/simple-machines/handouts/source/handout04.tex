@@ -1,0 +1,185 @@
+\documentclass[nobib]{tufte-handout}
+\usepackage{sciencehandout}
+\title{Ramp or Wedge?}
+\handoutauthor
+\date{Simple Machines \textperiodcentered{} Handout 4}
+
+\begin{document}
+\maketitle
+\gearlogo
+
+\begin{abstract}
+\noindent A ramp and a wedge look alike, but they are different machines. This handout shows how each one makes a job easier, and gives you one test to tell them apart.
+\end{abstract}
+
+\begin{guess}
+A kitchen knife cuts bread. Is a knife an inclined plane (a ramp)?\par\smallskip
+\textbf{(a)}\ Yes, it is a ramp\par \textbf{(b)}\ No, it is a wedge\par \textbf{(c)}\ No, it is a lever\par\smallskip
+\textit{The answer is in the section ``The wedge.''}
+\end{guess}
+
+\needspace{8\baselineskip}\section{The inclined plane}
+
+\newthought{An inclined plane} is a flat surface that slopes. A ramp, a slide and a wheelchair ramp are all inclined planes. The ramp stays still. You move the load along it.\word{Inclined plane}{A sloping surface that does not move. It is a ramp.}
+
+\noindent Why use a ramp? It is easier to push a heavy box up a long slope than to lift it straight up. The slope spreads the lift over a longer path.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=1.3cm,y=1.3cm]
+\draw[gnd] (-0.3,0) -- (5.6,0);
+\fill[fulcc!20] (0,0) -- (4.9,0) -- (4.9,1) -- cycle;
+\draw[very thick,color=fulcc] (0,0) -- (4.9,1) -- (4.9,0);
+\begin{scope}[rotate=11.5]
+\node[crate,minimum width=0.7cm,minimum height=0.45cm,anchor=south west] at (4.1,0.03) {};
+\end{scope}
+\draw[efarrow] (0.3,0.42) -- (1.2,0.6);
+\node[lbl,rotate=11.5,anchor=south] at (2.6,0.58) {length = 10 ft};
+\draw[<->,thick,color=fulcc] (5.2,0) -- (5.2,1) node[midway,right,lbl] {height = 2 ft};
+\end{tikzpicture}
+\caption{A 10-foot ramp that lifts a box 2 feet. The ramp is drawn to scale.}
+\end{figure}
+
+\noindent To find the mechanical advantage, divide the length by the height:
+
+\begin{center}
+\textbf{MA of a ramp} $=$ \textbf{length} $\div$ \textbf{height}
+\end{center}
+
+\noindent For this ramp, MA $= 10 \div 2 = 5$. The ramp makes lifting \textbf{5 times easier}. A 20-pound box needs only a 4-pound push, because $20 \div 5 = 4$.
+
+\needspace{8\baselineskip}\section{Long and gentle, or short and steep?}
+
+\newthought{Let's lift a 12-pound box} up 2 feet, using three different ramps:
+
+\begin{center}\small
+\begin{tabular}{rcrl}
+\toprule
+\textbf{Ramp length} & \textbf{MA} & \textbf{Push needed} & \textbf{You push for} \\
+\midrule
+4 feet & $4 \div 2 = 2$ & 6 pounds & 4 feet \\
+6 feet & $6 \div 2 = 3$ & 4 pounds & 6 feet \\
+12 feet & $12 \div 2 = 6$ & 2 pounds & 12 feet \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{keyidea}
+A longer, gentler ramp needs a smaller push, but you push for a longer distance. You never get something for nothing. This is the trade from Handout~0.
+\end{keyidea}
+
+\needspace{8\baselineskip}\section{The wedge}
+
+\newthought{A wedge} is a thick end and a thin end, like a doorstop, an axe or a knife. You push the wedge into something, and it pushes the material apart.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[draw=ink,fill=boxc!50,thick] (0,0) rectangle (4,1.6);
+\fill[fulcc] (1.5,1.6) -- (2.5,1.6) -- (2.0,0.5) -- cycle;
+\draw[very thick,color=ink] (1.5,1.6) -- (2.0,0.5) -- (2.5,1.6) -- cycle;
+\draw[efarrow] (2.0,2.8) -- (2.0,1.75);
+\node[elbl,above] at (2.0,2.8) {push down};
+\draw[ldarrow] (0,0.9) -- (-0.8,0.9);
+\draw[ldarrow] (4,0.9) -- (4.8,0.9);
+\node[llbl,anchor=west] at (5.0,0.9) {wood splits};
+\end{tikzpicture}
+\caption{A wedge moves down and pushes the wood apart sideways.}
+\end{figure}
+
+\noindent So what is the difference? Here is the test:
+
+\begin{center}
+\textbf{An inclined plane stays still.} \quad \textbf{A wedge moves.}
+\end{center}
+
+\noindent You walk up a ramp, and the ramp stays put. You push a doorstop under a door, and the doorstop moves. A knife is a thin wedge that moves through bread, so the answer to the Guess first is \textbf{(b)}.
+
+\noindent A thin wedge, one that is long and narrow, is easier to push in.\word{Wedge}{A sloping tool that moves into something to split or cut it.} This is why a sharp knife cuts better than a dull one.
+
+\begin{handsfact}
+In the Science Olympiad each simple machine counts as its own machine. Do not call a wedge an inclined plane, or the other way around. Ask: does the sloped part move?
+\end{handsfact}
+
+\needspace{8\baselineskip}\section{Words to know}
+
+\begin{center}\small
+\begin{tabular}{p{3.3cm}p{6.2cm}}
+\toprule
+\textbf{Inclined plane} & A flat slope that stays still. \\
+\textbf{Wedge} & A thick-to-thin shape that moves. \\
+\textbf{Length} & How long the slope is. \\
+\textbf{Height} & How high the ramp lifts the load. \\
+\textbf{Width} & How thick the wedge is at its wide end. \\
+\textbf{Slope} & How steep a ramp is. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\needspace{8\baselineskip}\section{More examples, step by step}
+
+\noindent Read each example slowly. Cover the answer with your hand and try it first.
+
+\noindent\textbf{Example 1.} \textbf{A truck ramp.} A ramp is 12 feet long and lifts a box 3 feet. MA $= 12 \div 3 = 4$. A 40-pound box needs only $40 \div 4 = 10$ pounds of push.\par\smallskip
+
+\noindent\textbf{Example 2.} \textbf{Which ramp is easier? Both lift a box 2 feet.} Ramp A is 4 feet long, MA $= 2$. Ramp B is 8 feet long, MA $= 4$. Ramp B is easier, but you push the box farther.\par\smallskip
+
+\noindent\textbf{Example 3.} \textbf{A wedge.} A doorstop is 6 inches long and 2 inches wide at the thick end. MA $= 6 \div 2 = 3$. A long thin wedge is stronger than a short fat one.\par\smallskip
+
+\noindent\textbf{Example 4.} \textbf{Ramp or wedge? A slide at the park stays still while you move on it: inclined plane.} An axe moves into the wood: wedge.\par\smallskip
+
+\begin{handsfact}[Mistakes to avoid]
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+  \item Saying a ramp is a wedge. The ramp stays still, so it is an inclined plane.
+  \item Thinking a steeper ramp is easier. A gentler, longer ramp is easier.
+  \item Using the wrong numbers. For a ramp use length $\div$ height.
+\end{itemize}
+\end{handsfact}
+
+\needspace{13\baselineskip}
+\begin{tryit}
+\textbf{You need:} a board, a few books, a toy car, a doorstop (or a folded piece of cardboard), a ruler.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+  \item Prop the board on a stack of books to make a ramp. Measure its length and its height. Divide to find the MA.
+  \item Push the toy car up the ramp. Make the ramp longer by using a longer board. Does the car go up more easily?
+  \item Push a doorstop under a door. Did the door move up? What moved: the door, the doorstop, or both?
+  \item \textbf{What to notice:} the ramp stays still. The doorstop is the thing that moves.
+\end{enumerate}
+\end{tryit}
+
+\vspace{6pt}
+\needspace{15\baselineskip}
+\begin{checkyourself}
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item A 10-foot ramp lifts a box 2 feet high. How many times easier is it? \textbf{(a)} 2 \enskip \textbf{(b)} 5 \enskip \textbf{(c)} 8
+  \item To lift a box, which ramp needs the smaller push? \textbf{(a)} a long gentle ramp \enskip \textbf{(b)} a short steep ramp \enskip \textbf{(c)} they are the same
+  \item A doorstop pushed under a door is a \textbf{(a)} inclined plane \enskip \textbf{(b)} wedge \enskip \textbf{(c)} screw.
+  \item A 12-foot ramp lifts a box 3 feet. What is the MA?
+\end{enumerate}
+\end{checkyourself}
+
+\vspace{6pt}
+\noindent{\small\textbf{Answers:} \emph{Guess first:} (b). \enskip 1.~(b), $10 \div 2 = 5$. \enskip 2.~(a). \enskip 3.~(b). \enskip 4.~MA $= 12 \div 3 = 4$.}
+
+\needspace{14\baselineskip}
+\begin{checkyourself}[More practice]
+\begin{enumerate}[leftmargin=*,itemsep=3pt]
+  \item A ramp is 6 feet long and 2 feet high. What is MA?
+  \item Which one stays still while you use it: a wedge or an inclined plane?
+  \item To lift a box 2 feet, which is easier: a 4-foot ramp or an 8-foot ramp?
+  \item A wedge is 8 inches long and 2 inches wide. What is MA?
+  \item An axe splitting a log is which simple machine?
+  \item A playground slide is which simple machine?
+\end{enumerate}
+\end{checkyourself}
+
+\vspace{6pt}
+\noindent{\small\textbf{Answers to more practice:} 1.~3. \enskip 2.~An inclined plane. \enskip 3.~The 8-foot ramp. \enskip 4.~4. \enskip 5.~A wedge. \enskip 6.~An inclined plane.}
+
+\vspace{4pt}
+\noindent{\small\textbf{Play next:} Machine Detective.}
+
+\vspace{6pt}
+\noindent{\footnotesize\color{gray}Simple Machines handout series. Questions written for practice for the Elementary Science Olympiad.}
+
+\end{document}

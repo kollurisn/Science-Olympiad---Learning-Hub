@@ -1,0 +1,92 @@
+% Science handout style: Tufte handout, big type, one accent colour per series.
+% Adapted from the Apex Warriors robotics handout style. Reusable for other topics:
+% change \handoutauthor, the series line in each \date, and (optionally) \topiccolor.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{sciencehandout}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage{graphicx,booktabs,xcolor,enumitem,amsmath,needspace}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathmorphing,patterns}
+
+% ---- colours ----
+\definecolor{topic}{HTML}{1B7F8C}      % series accent (teal)
+\definecolor{ink}{HTML}{1E2328}
+\definecolor{mist}{HTML}{EEF5F6}
+\definecolor{effortc}{HTML}{2B6CB0}    % Effort = blue
+\definecolor{loadc}{HTML}{D9822B}      % Load = orange
+\definecolor{fulcc}{HTML}{4A5560}      % Fulcrum / frame = slate
+\definecolor{boxc}{HTML}{C9A66B}       % boxes and crates = tan
+\definecolor{gold}{HTML}{F2B705}
+
+% ---- bigger type for young readers ----
+\makeatletter
+\renewcommand\normalsize{\@setfontsize\normalsize{13}{18}}
+\renewcommand\small{\@setfontsize\small{12}{16}}
+\renewcommand\footnotesize{\@setfontsize\footnotesize{10.5}{13.5}}
+\renewcommand\scriptsize{\@setfontsize\scriptsize{9}{11}}
+\renewcommand\large{\@setfontsize\large{15}{19}}
+\renewcommand\Large{\@setfontsize\Large{18}{22}}
+\renewcommand\LARGE{\@setfontsize\LARGE{22}{27}}
+\renewcommand\huge{\@setfontsize\huge{26}{31}}
+\makeatother
+\AtBeginDocument{\normalsize}
+\setmarginnotefont{\footnotesize}
+\setcaptionfont{\footnotesize}
+
+% ---- boxes ----
+\newtcolorbox{guess}[1][Guess first]{enhanced,breakable,colback=mist,colframe=topic,boxrule=0pt,leftrule=3pt,arc=0pt,
+  left=8pt,right=8pt,top=6pt,bottom=6pt,fonttitle=\itshape\color{topic},coltitle=topic,colbacktitle=mist,
+  title={#1},attach title to upper={\quad}}
+\newtcolorbox{tryit}[1][Try it at home]{enhanced,breakable,colback=white,colframe=ink,boxrule=0.4pt,arc=2pt,
+  left=8pt,right=8pt,top=6pt,bottom=6pt,fonttitle=\bfseries\sffamily\small,coltitle=white,colbacktitle=ink,title={#1}}
+\newtcolorbox{checkyourself}[1][Check yourself]{enhanced,breakable,colback=white,colframe=topic,boxrule=0.6pt,arc=2pt,
+  left=8pt,right=8pt,top=6pt,bottom=6pt,fonttitle=\bfseries\sffamily\small,coltitle=white,colbacktitle=topic,title={#1}}
+\newtcolorbox{keyidea}{enhanced,colback=white,colframe=white,boxrule=0pt,left=4pt,right=4pt,top=2pt,bottom=2pt,
+  fontupper=\small,before upper={\textbf{\color{topic}Key idea}\par}}
+\newtcolorbox{handsfact}[1][Event note]{enhanced,breakable,colback=white,colframe=topic,boxrule=0.6pt,arc=2pt,
+  left=8pt,right=8pt,top=6pt,bottom=6pt,fonttitle=\bfseries\sffamily\small,coltitle=white,colbacktitle=topic,title={#1}}
+
+% ---- margin word definitions ----
+\newcommand{\word}[2]{\marginnote{\textbf{\color{topic}#1}\enskip #2}}
+
+% ---- a simple gear emblem beside the title (original artwork, no logo needed) ----
+\newcommand{\gearlogo}{\marginnote[0.2cm]{\begin{tikzpicture}[scale=0.62]
+  \foreach \a in {0,45,...,315}{\begin{scope}[rotate=\a]\fill[topic] (0.82,-0.19) rectangle (1.22,0.19);\end{scope}}
+  \fill[topic] (0,0) circle (0.98);
+  \fill[white] (0,0) circle (0.36);
+  \fill[gold] (0,0) circle (0.2);
+\end{tikzpicture}}}
+
+% ---- byline ----
+\newcommand{\handoutauthor}{\author[Niharika Kolluri]{\hbox{\footnotesize Niharika Kolluri \textbar{} Coach, Bemis Elementary School, Troy, Michigan}}}
+
+% ---- figure helpers (tikz styles) ----
+\tikzset{
+  beam/.style={line width=4pt,line cap=round,color=fulcc},
+  efarrow/.style={-{Stealth[length=3.2mm]},very thick,color=effortc},
+  ldarrow/.style={-{Stealth[length=3.2mm]},very thick,color=loadc},
+  gnd/.style={very thick,color=fulcc},
+  lbl/.style={font=\sffamily\small,inner sep=2pt},
+  elbl/.style={font=\sffamily\small\bfseries,color=effortc},
+  llbl/.style={font=\sffamily\small\bfseries,color=loadc},
+  flbl/.style={font=\sffamily\small\bfseries,color=fulcc},
+  crate/.style={draw=ink,fill=boxc,thick,rounded corners=1pt},
+}
+% triangle pivot with ground line, tip at (#1,#2)
+\newcommand{\pivot}[2]{\fill[fulcc] (#1,#2) -- ++(-0.3,-0.5) -- ++(0.6,0) -- cycle;
+  \draw[gnd] (#1-0.55,#2-0.5) -- (#1+0.55,#2-0.5);}
+
+% ---- reusable lever figure with effort arm 6 and load arm 2: #1 = effort-arm label, #2 = load-arm label ----
+\newcommand{\leverfigure}[2]{\begin{tikzpicture}[x=0.75cm,y=0.75cm]
+\pivot{0}{0}
+\draw[beam] (-6.5,0) -- (2.6,0);
+\draw[efarrow] (-6,1.7) -- (-6,0.25);
+\node[elbl,above] at (-6,1.7) {Effort};
+\node[crate,minimum width=1.0cm,minimum height=0.8cm,anchor=south] at (2,0.1) {};
+\node[llbl,above] at (2,1.2) {Load};
+\node[flbl,anchor=north] at (0,-0.6) {Fulcrum};
+\draw[<->,thick,color=effortc] (-6,-1.7) -- (0,-1.7) node[midway,below,lbl] {#1};
+\draw[<->,thick,color=loadc] (0,-2.7) -- (2,-2.7) node[midway,below,lbl] {#2};
+\draw[dotted,color=fulcc] (0,-1.15) -- (0,-2.9);
+\end{tikzpicture}}

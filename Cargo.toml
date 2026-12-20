@@ -1,0 +1,7 @@
+[workspace]
+members = ["core", "topics/simple-machines/physics"]
+resolver = "2"
+
+[profile.release]
+opt-level = "s"
+lto = true

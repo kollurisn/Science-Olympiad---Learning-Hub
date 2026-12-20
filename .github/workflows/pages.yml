@@ -1,0 +1,70 @@
+name: Build and deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install wasm-pack
+        run: cargo install wasm-pack --locked
+
+      - name: Rust tests (physics and quiz engine)
+        run: cargo test --workspace
+
+      - name: JavaScript backup tests
+        run: node --test tests/engine_js.test.mjs
+
+      - name: Build WebAssembly for the site
+        run: |
+          wasm-pack build core --release --target web --out-dir ../web/pkg/quiz_core --out-name quiz_core
+          wasm-pack build topics/simple-machines/physics --release --target web --out-dir ../../../web/pkg/sm_physics --out-name sm_physics
+
+      - name: Smoke test the built WebAssembly against the shared test vectors
+        run: |
+          wasm-pack build core --release --target nodejs --out-dir ../target/node-quiz --out-name quiz_core
+          wasm-pack build topics/simple-machines/physics --release --target nodejs --out-dir ../../../target/node-physics --out-name sm_physics
+          node tests/wasm_smoke.cjs
+
+      - name: Assemble the site
+        run: |
+          mkdir _site
+          cp -r index.html topics.json web topics _site/
+          rm -f _site/web/pkg/*/.gitignore _site/web/pkg/*/package.json _site/web/pkg/*/README.md
+          rm -rf _site/topics/simple-machines/physics _site/topics/simple-machines/handouts/source
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

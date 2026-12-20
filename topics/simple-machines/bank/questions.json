@@ -1,0 +1,3698 @@
+[
+ {
+  "id": "I01",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "Scissors contain which simple machines?",
+  "options": [
+   "inclined plane and lever",
+   "lever and wedge",
+   "pulley and screw"
+  ],
+  "answer": 1,
+  "why": "Handles pivot like a lever, blades cut like wedges."
+ },
+ {
+  "id": "I02",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wedge",
+  "question": "A doorstop is pushed under a door. It is a:",
+  "options": [
+   "screw",
+   "wedge",
+   "inclined plane"
+  ],
+  "answer": 1,
+  "why": "It moves when pushed. A ramp stays still."
+ },
+ {
+  "id": "I03",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "identify",
+  "points": 1,
+  "machine": "screw",
+  "question": "A jar lid turns along grooves as you close it. It is a:",
+  "options": [
+   "wedge",
+   "pulley",
+   "screw"
+  ],
+  "answer": 2,
+  "why": "The threads are the grooves."
+ },
+ {
+  "id": "I04",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wheel and axle",
+  "question": "A doorknob turned to open a latch is a:",
+  "options": [
+   "wedge",
+   "wheel and axle",
+   "lever"
+  ],
+  "answer": 1,
+  "why": "A big knob turns a small shaft."
+ },
+ {
+  "id": "I05",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "identify",
+  "points": 1,
+  "machine": "pulley",
+  "question": "A rope runs over a wheel at the top of a flagpole. It is a:",
+  "options": [
+   "screw",
+   "pulley",
+   "inclined plane"
+  ],
+  "answer": 1,
+  "why": "A rope over a wheel is a pulley."
+ },
+ {
+  "id": "I06",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "inclined plane",
+  "question": "A wheelchair ramp at a library door is an:",
+  "options": [
+   "wedge",
+   "lever",
+   "inclined plane"
+  ],
+  "answer": 2,
+  "why": "It stays still and the person moves along it."
+ },
+ {
+  "id": "I07",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "A nutcracker has two arms joined at one end. It is a:",
+  "options": [
+   "lever",
+   "pulley",
+   "screw"
+  ],
+  "answer": 0,
+  "why": "The arms pivot at the joined end."
+ },
+ {
+  "id": "I08",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wedge",
+  "question": "A kitchen knife cutting bread is a:",
+  "options": [
+   "pulley",
+   "wheel and axle",
+   "wedge"
+  ],
+  "answer": 2,
+  "why": "The thin edge moves into the bread."
+ },
+ {
+  "id": "I09",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "A seesaw is a:",
+  "options": [
+   "screw",
+   "wedge",
+   "lever"
+  ],
+  "answer": 2,
+  "why": "A board on a pivot."
+ },
+ {
+  "id": "I10",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wheel and axle",
+  "question": "A faucet handle you turn is a:",
+  "options": [
+   "inclined plane",
+   "wedge",
+   "wheel and axle"
+  ],
+  "answer": 2,
+  "why": "Turning the handle turns the shaft inside."
+ },
+ {
+  "id": "C01",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "The point a seesaw balances on is the:",
+  "options": [
+   "load",
+   "effort",
+   "fulcrum"
+  ],
+  "answer": 2,
+  "why": "The pivot of a lever is the fulcrum."
+ },
+ {
+  "id": "C02",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "The weight you want to lift with a lever is the:",
+  "options": [
+   "load",
+   "fulcrum",
+   "effort"
+  ],
+  "answer": 0,
+  "why": "The load is the thing being moved."
+ },
+ {
+  "id": "C03",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Scissors are a lever with the fulcrum:",
+  "options": [
+   "at the load end",
+   "at the effort end",
+   "between the effort and the load"
+  ],
+  "answer": 2,
+  "why": "The pivot sits between the handles and the blades: first class."
+ },
+ {
+  "id": "C04",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "In a wheelbarrow the load sits between the wheel and your hands. It is a lever of the:",
+  "options": [
+   "first class",
+   "third class",
+   "second class"
+  ],
+  "answer": 2,
+  "why": "The load is between the fulcrum and the effort."
+ },
+ {
+  "id": "C05",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Tweezers are a lever with the effort between the fulcrum and the load. This is a:",
+  "options": [
+   "third class",
+   "second class",
+   "first class"
+  ],
+  "answer": 0,
+  "why": "The effort is in the middle."
+ },
+ {
+  "id": "C06",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever has an effort arm of 8 cm and a load arm of 2 cm. How many times easier does it make lifting?",
+  "options": [
+   "2",
+   "6",
+   "4"
+  ],
+  "answer": 2,
+  "why": "8 divided by 2 is 4."
+ },
+ {
+  "id": "C07",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Effort arm 6 cm, load arm 3 cm, load 20 pounds. Effort needed?",
+  "options": [
+   "10 pounds",
+   "5 pounds",
+   "40 pounds"
+  ],
+  "answer": 0,
+  "why": "20 x 3 = effort x 6, so effort is 10."
+ },
+ {
+  "id": "C08",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 6 pounds sits 2 steps from the fulcrum. An effort of 2 pounds balances it. How many steps from the fulcrum is the effort?",
+  "options": [
+   "3",
+   "6",
+   "12"
+  ],
+  "answer": 1,
+  "why": "6 x 2 = 2 x 6."
+ },
+ {
+  "id": "C09",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "The effort arm is longer than the load arm. Which end moves farther?",
+  "options": [
+   "the load end",
+   "the same",
+   "the effort end"
+  ],
+  "answer": 2,
+  "why": "The longer arm sweeps a bigger arc."
+ },
+ {
+  "id": "C10",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "On the same lever, which end moves faster?",
+  "options": [
+   "the same",
+   "the effort end",
+   "the load end"
+  ],
+  "answer": 1,
+  "why": "It covers more distance in the same time."
+ },
+ {
+  "id": "C11",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A 10 ft ramp lifts a box 2 ft high. How many times easier?",
+  "options": [
+   "2",
+   "5",
+   "8"
+  ],
+  "answer": 1,
+  "why": "10 divided by 2 is 5."
+ },
+ {
+  "id": "C12",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "To lift a box, which ramp needs the smaller push?",
+  "options": [
+   "a short steep ramp",
+   "a long gentle ramp",
+   "the same"
+  ],
+  "answer": 1,
+  "why": "Gentler slope, less force, more distance."
+ },
+ {
+  "id": "C13",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Threads packed close together on a screw mean:",
+  "options": [
+   "fewer turns, more push",
+   "more turns, less push each turn",
+   "no change"
+  ],
+  "answer": 1,
+  "why": "A gentle spiral is like a long ramp."
+ },
+ {
+  "id": "C14",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel of radius 4 inches turns an axle of radius 1 inch. Turning the wheel makes the job how many times easier?",
+  "options": [
+   "4",
+   "5",
+   "3"
+  ],
+  "answer": 0,
+  "why": "4 divided by 1 is 4."
+ },
+ {
+  "id": "C15",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Four rope strands hold up a 20 pound load. Pull needed?",
+  "options": [
+   "5 pounds",
+   "20 pounds",
+   "4 pounds"
+  ],
+  "answer": 0,
+  "why": "20 divided by 4 is 5."
+ },
+ {
+  "id": "C16",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Four strands lift a load 3 feet. How much rope do you pull?",
+  "options": [
+   "12 feet",
+   "3 feet",
+   "7 feet"
+  ],
+  "answer": 0,
+  "why": "4 x 3 = 12."
+ },
+ {
+  "id": "C17",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A single fixed pulley, like a flagpole pulley, changes the:",
+  "options": [
+   "direction of the force",
+   "distance only",
+   "size of the force"
+  ],
+  "answer": 0,
+  "why": "You pull down, the load goes up, the force stays the same."
+ },
+ {
+  "id": "C18",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Work equals:",
+  "options": [
+   "Force + Distance",
+   "Force / Distance",
+   "Force x Distance"
+  ],
+  "answer": 2,
+  "why": "This is the event formula."
+ },
+ {
+  "id": "C19",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "In an ideal machine, work in compared with work out is:",
+  "options": [
+   "smaller",
+   "equal",
+   "larger"
+  ],
+  "answer": 1,
+  "why": "No friction, so nothing is lost."
+ },
+ {
+  "id": "C20",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp 6 feet long lifts a 12 pound box 2 feet. Effort needed?",
+  "options": [
+   "6 pounds",
+   "2 pounds",
+   "4 pounds"
+  ],
+  "answer": 2,
+  "why": "12 x 2 = effort x 6, so effort is 4."
+ },
+ {
+  "id": "C21",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine makes the force smaller. The distance you push becomes:",
+  "options": [
+   "larger",
+   "smaller",
+   "the same"
+  ],
+  "answer": 0,
+  "why": "That is the trade-off."
+ },
+ {
+  "id": "C22",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Mechanical Advantage equals:",
+  "options": [
+   "Force Out / Force In",
+   "Force In x Force Out",
+   "Force In / Force Out"
+  ],
+  "answer": 0,
+  "why": "Output over input."
+ },
+ {
+  "id": "I11",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "A crowbar pries up a board by turning on a pivot. It is a:",
+  "options": [
+   "screw",
+   "lever",
+   "wedge"
+  ],
+  "answer": 1,
+  "why": "The crowbar turns on a pivot point."
+ },
+ {
+  "id": "I12",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "Tongs pick up food when you squeeze the arms. They are a:",
+  "options": [
+   "screw",
+   "pulley",
+   "lever"
+  ],
+  "answer": 2,
+  "why": "Two arms joined at one end pivot like levers."
+ },
+ {
+  "id": "I13",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "A bottle opener lifts a cap by turning on its tip. It is a:",
+  "options": [
+   "wheel and axle",
+   "wedge",
+   "lever"
+  ],
+  "answer": 2,
+  "why": "It is a bar that pivots."
+ },
+ {
+  "id": "I14",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "An oar moves a boat as you pull the handle. It is a:",
+  "options": [
+   "inclined plane",
+   "screw",
+   "lever"
+  ],
+  "answer": 2,
+  "why": "The oar pivots on the boat's side."
+ },
+ {
+  "id": "I15",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "A stapler pressed down on the top arm is a:",
+  "options": [
+   "screw",
+   "lever",
+   "pulley"
+  ],
+  "answer": 1,
+  "why": "The arm pivots at the back."
+ },
+ {
+  "id": "I16",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "A claw hammer pulls out a nail by rocking the handle. The handle is a:",
+  "options": [
+   "pulley",
+   "lever",
+   "screw"
+  ],
+  "answer": 1,
+  "why": "The handle is a bar that pivots on the wood."
+ },
+ {
+  "id": "I17",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "A balance scale has a beam resting on the middle. The beam is a:",
+  "options": [
+   "lever",
+   "wedge",
+   "inclined plane"
+  ],
+  "answer": 0,
+  "why": "A beam on a pivot is a lever."
+ },
+ {
+  "id": "I18",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "Pliers squeeze when you press the two handles. They are a:",
+  "options": [
+   "lever",
+   "inclined plane",
+   "pulley"
+  ],
+  "answer": 0,
+  "why": "The handles pivot around the joint."
+ },
+ {
+  "id": "I19",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "inclined plane",
+  "question": "A playground slide is an:",
+  "options": [
+   "inclined plane",
+   "wedge",
+   "lever"
+  ],
+  "answer": 0,
+  "why": "It stays still and you move down it."
+ },
+ {
+  "id": "I20",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "inclined plane",
+  "question": "A ramp is used to roll a barrel up onto a truck. The ramp is an:",
+  "options": [
+   "inclined plane",
+   "wedge",
+   "pulley"
+  ],
+  "answer": 0,
+  "why": "A slope that stays still is an inclined plane."
+ },
+ {
+  "id": "I21",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "inclined plane",
+  "question": "A road that slopes up a hill is an:",
+  "options": [
+   "screw",
+   "pulley",
+   "inclined plane"
+  ],
+  "answer": 2,
+  "why": "It is a slope that does not move."
+ },
+ {
+  "id": "I22",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "inclined plane",
+  "question": "A skateboard ramp is an:",
+  "options": [
+   "inclined plane",
+   "wheel and axle",
+   "wedge"
+  ],
+  "answer": 0,
+  "why": "It is a slope that stays still."
+ },
+ {
+  "id": "I23",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "inclined plane",
+  "question": "A board leans from the ground to a wagon bed. It is an:",
+  "options": [
+   "wedge",
+   "inclined plane",
+   "lever"
+  ],
+  "answer": 1,
+  "why": "It is a fixed slope."
+ },
+ {
+  "id": "I24",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "inclined plane",
+  "question": "A loading dock ramp for hand trucks is an:",
+  "options": [
+   "screw",
+   "wedge",
+   "inclined plane"
+  ],
+  "answer": 2,
+  "why": "It is a fixed slope."
+ },
+ {
+  "id": "I25",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wedge",
+  "question": "An axe splits a log when it is driven in. The blade is a:",
+  "options": [
+   "wedge",
+   "lever",
+   "pulley"
+  ],
+  "answer": 0,
+  "why": "The thin edge moves into the wood."
+ },
+ {
+  "id": "I26",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wedge",
+  "question": "A chisel is hit with a mallet to cut wood. The cutting end is a:",
+  "options": [
+   "wedge",
+   "screw",
+   "inclined plane"
+  ],
+  "answer": 0,
+  "why": "The sharp end moves into the wood."
+ },
+ {
+  "id": "I27",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wedge",
+  "question": "The sharp end of a nail is pushed into wood. The tip is a:",
+  "options": [
+   "wedge",
+   "inclined plane",
+   "pulley"
+  ],
+  "answer": 0,
+  "why": "It moves in and pushes the wood apart."
+ },
+ {
+  "id": "I28",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wedge",
+  "question": "A shovel's sharp edge is pushed into soil. The edge is a:",
+  "options": [
+   "pulley",
+   "wheel and axle",
+   "wedge"
+  ],
+  "answer": 2,
+  "why": "The thin edge moves and splits the soil."
+ },
+ {
+  "id": "I29",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wedge",
+  "question": "The blade inside a pencil sharpener cuts away wood. It is a:",
+  "options": [
+   "pulley",
+   "wedge",
+   "screw"
+  ],
+  "answer": 1,
+  "why": "A thin edge that moves is a wedge."
+ },
+ {
+  "id": "I30",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wedge",
+  "question": "A thumbtack's point is pushed into a board. The point is a:",
+  "options": [
+   "inclined plane",
+   "wedge",
+   "lever"
+  ],
+  "answer": 1,
+  "why": "It moves in and spreads the wood."
+ },
+ {
+  "id": "I31",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "identify",
+  "points": 1,
+  "machine": "screw",
+  "question": "A bolt and nut hold two boards together. The bolt is a:",
+  "options": [
+   "lever",
+   "screw",
+   "wedge"
+  ],
+  "answer": 1,
+  "why": "The thread winds around the bolt."
+ },
+ {
+  "id": "I32",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "identify",
+  "points": 1,
+  "machine": "screw",
+  "question": "The base of a light bulb is twisted into the socket. It is a:",
+  "options": [
+   "wedge",
+   "pulley",
+   "screw"
+  ],
+  "answer": 2,
+  "why": "The grooves are a thread."
+ },
+ {
+  "id": "I33",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "identify",
+  "points": 1,
+  "machine": "screw",
+  "question": "A C-clamp is tightened by turning its handle. The tightening part is a:",
+  "options": [
+   "inclined plane",
+   "wheel and axle",
+   "screw"
+  ],
+  "answer": 2,
+  "why": "The threaded rod is a screw."
+ },
+ {
+  "id": "I34",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "identify",
+  "points": 1,
+  "machine": "screw",
+  "question": "A corkscrew is twisted into a cork. It is a:",
+  "options": [
+   "screw",
+   "lever",
+   "inclined plane"
+  ],
+  "answer": 0,
+  "why": "The spiral is a screw."
+ },
+ {
+  "id": "I35",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "identify",
+  "points": 1,
+  "machine": "screw",
+  "question": "A water bottle cap twists on and off. It uses a:",
+  "options": [
+   "pulley",
+   "screw",
+   "wedge"
+  ],
+  "answer": 1,
+  "why": "The cap and bottle neck have threads."
+ },
+ {
+  "id": "I36",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wheel and axle",
+  "question": "A steering wheel turns a shaft. It is a:",
+  "options": [
+   "inclined plane",
+   "pulley",
+   "wheel and axle"
+  ],
+  "answer": 2,
+  "why": "A big wheel turns a small shaft."
+ },
+ {
+  "id": "I37",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wheel and axle",
+  "question": "A screwdriver's handle turns its shaft. The handle and shaft are a:",
+  "options": [
+   "wheel and axle",
+   "inclined plane",
+   "wedge"
+  ],
+  "answer": 0,
+  "why": "A wide handle turns a narrow shaft."
+ },
+ {
+  "id": "I38",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wheel and axle",
+  "question": "A hand crank winds a bucket up a well. The crank is a:",
+  "options": [
+   "wedge",
+   "inclined plane",
+   "wheel and axle"
+  ],
+  "answer": 2,
+  "why": "The crank turns an axle."
+ },
+ {
+  "id": "I39",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wheel and axle",
+  "question": "A knob on a stove turns a small shaft. It is a:",
+  "options": [
+   "wheel and axle",
+   "lever",
+   "wedge"
+  ],
+  "answer": 0,
+  "why": "A big knob turns a small shaft."
+ },
+ {
+  "id": "I40",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wheel and axle",
+  "question": "The handle on a fishing reel turns the reel's shaft. It is a:",
+  "options": [
+   "wheel and axle",
+   "inclined plane",
+   "wedge"
+  ],
+  "answer": 0,
+  "why": "The handle is a wheel turning an axle."
+ },
+ {
+  "id": "I41",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wheel and axle",
+  "question": "A dial knob on a radio is turned to change the station. It is a:",
+  "options": [
+   "wheel and axle",
+   "pulley",
+   "wedge"
+  ],
+  "answer": 0,
+  "why": "A big knob turns a small shaft."
+ },
+ {
+  "id": "I42",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wheel and axle",
+  "question": "A hand crank on an ice cream maker turns a shaft. The crank is a:",
+  "options": [
+   "inclined plane",
+   "screw",
+   "wheel and axle"
+  ],
+  "answer": 2,
+  "why": "The crank is a wheel on an axle."
+ },
+ {
+  "id": "I43",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "identify",
+  "points": 1,
+  "machine": "pulley",
+  "question": "A clothesline loop runs over a small wheel on a pole. The wheel is a:",
+  "options": [
+   "wedge",
+   "screw",
+   "pulley"
+  ],
+  "answer": 2,
+  "why": "A rope over a wheel is a pulley."
+ },
+ {
+  "id": "I44",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "identify",
+  "points": 1,
+  "machine": "pulley",
+  "question": "A sailor raises a sail by pulling a rope over a wheel at the top of the mast. It is a:",
+  "options": [
+   "inclined plane",
+   "lever",
+   "pulley"
+  ],
+  "answer": 2,
+  "why": "A rope over a wheel is a pulley."
+ },
+ {
+  "id": "I45",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "identify",
+  "points": 1,
+  "machine": "pulley",
+  "question": "A crane lifts a beam with a rope and a hook that hangs from a wheel. It uses a:",
+  "options": [
+   "screw",
+   "pulley",
+   "wedge"
+  ],
+  "answer": 1,
+  "why": "Rope and wheel make a pulley."
+ },
+ {
+  "id": "I46",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "identify",
+  "points": 1,
+  "machine": "pulley",
+  "question": "A bucket is lifted from a well by a rope over a wheel. The wheel is a:",
+  "options": [
+   "screw",
+   "lever",
+   "pulley"
+  ],
+  "answer": 2,
+  "why": "A rope over a wheel is a pulley."
+ },
+ {
+  "id": "I47",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "identify",
+  "points": 1,
+  "machine": "pulley",
+  "question": "A rope runs over a wheel above a barn door to lift hay. The wheel is a:",
+  "options": [
+   "inclined plane",
+   "pulley",
+   "screw"
+  ],
+  "answer": 1,
+  "why": "A rope over a wheel is a pulley."
+ },
+ {
+  "id": "I48",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wheel and axle",
+  "question": "A hand-cranked can opener has a crank and a sharp cutting wheel. Which machines does it use?",
+  "options": [
+   "wheel and axle and wedge",
+   "lever and inclined plane",
+   "pulley and screw"
+  ],
+  "answer": 0,
+  "why": "The crank is a wheel and axle and the cutting edge is a wedge."
+ },
+ {
+  "id": "I49",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "identify",
+  "points": 1,
+  "machine": "screw",
+  "question": "A screw jack lifts a car when its handle turns a threaded rod. The rod is a:",
+  "options": [
+   "wedge",
+   "pulley",
+   "screw"
+  ],
+  "answer": 2,
+  "why": "The thread winds around the rod."
+ },
+ {
+  "id": "I50",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "identify",
+  "points": 1,
+  "machine": "screw",
+  "question": "A vise closes when you turn a long threaded handle. The threaded part is a:",
+  "options": [
+   "screw",
+   "wedge",
+   "inclined plane"
+  ],
+  "answer": 0,
+  "why": "Threads wind around the rod."
+ },
+ {
+  "id": "I51",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "A fishing rod is held at the bottom and the tip lifts the fish. The rod is a:",
+  "options": [
+   "lever",
+   "screw",
+   "wedge"
+  ],
+  "answer": 0,
+  "why": "It is a bar that pivots on your hand."
+ },
+ {
+  "id": "I52",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wedge",
+  "question": "A splitting wedge is hammered into a log to crack it. It is a:",
+  "options": [
+   "inclined plane",
+   "screw",
+   "wedge"
+  ],
+  "answer": 2,
+  "why": "It moves in and forces the wood apart."
+ },
+ {
+  "id": "I53",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "identify",
+  "points": 1,
+  "machine": "pulley",
+  "question": "A flag is raised by a rope that passes over a wheel on the pole. The wheel is a:",
+  "options": [
+   "pulley",
+   "wedge",
+   "screw"
+  ],
+  "answer": 0,
+  "why": "Rope on a wheel is a pulley."
+ },
+ {
+  "id": "C23",
+  "topic": "simple-machines",
+  "handout": "00",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A force of 3 pounds moves a box 4 feet. How much work is done?",
+  "options": [
+   "12 foot-pounds",
+   "24 foot-pounds",
+   "7 foot-pounds"
+  ],
+  "answer": 0,
+  "why": "Work = 3 x 4 = 12."
+ },
+ {
+  "id": "C24",
+  "topic": "simple-machines",
+  "handout": "00",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A force of 5 pounds moves a box 6 feet. How much work is done?",
+  "options": [
+   "60 foot-pounds",
+   "30 foot-pounds",
+   "11 foot-pounds"
+  ],
+  "answer": 1,
+  "why": "Work = 5 x 6 = 30."
+ },
+ {
+  "id": "C25",
+  "topic": "simple-machines",
+  "handout": "00",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A force of 2 pounds moves a box 9 feet. How much work is done?",
+  "options": [
+   "18 foot-pounds",
+   "36 foot-pounds",
+   "11 foot-pounds"
+  ],
+  "answer": 0,
+  "why": "Work = 2 x 9 = 18."
+ },
+ {
+  "id": "C26",
+  "topic": "simple-machines",
+  "handout": "00",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A force of 4 pounds moves a box 7 feet. How much work is done?",
+  "options": [
+   "11 foot-pounds",
+   "56 foot-pounds",
+   "28 foot-pounds"
+  ],
+  "answer": 2,
+  "why": "Work = 4 x 7 = 28."
+ },
+ {
+  "id": "C27",
+  "topic": "simple-machines",
+  "handout": "00",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A force of 6 pounds moves a box 3 feet. How much work is done?",
+  "options": [
+   "9 foot-pounds",
+   "36 foot-pounds",
+   "18 foot-pounds"
+  ],
+  "answer": 2,
+  "why": "Work = 6 x 3 = 18."
+ },
+ {
+  "id": "C28",
+  "topic": "simple-machines",
+  "handout": "00",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A force of 8 pounds moves a box 2 feet. How much work is done?",
+  "options": [
+   "32 foot-pounds",
+   "16 foot-pounds",
+   "10 foot-pounds"
+  ],
+  "answer": 1,
+  "why": "Work = 8 x 2 = 16."
+ },
+ {
+  "id": "C29",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "You lift 12 pounds up 2 feet, then a machine lets you use 6 pounds. How far do you move the 6-pound effort?",
+  "options": [
+   "24 feet",
+   "2 feet",
+   "4 feet"
+  ],
+  "answer": 2,
+  "why": "Work 12 x 2 = 24. 24 / 6 = 4."
+ },
+ {
+  "id": "C30",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "You lift 10 pounds up 3 feet, then a machine lets you use 5 pounds. How far do you move the 5-pound effort?",
+  "options": [
+   "3 feet",
+   "6 feet",
+   "30 feet"
+  ],
+  "answer": 1,
+  "why": "Work 10 x 3 = 30. 30 / 5 = 6."
+ },
+ {
+  "id": "C31",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "You lift 20 pounds up 2 feet, then a machine lets you use 8 pounds. How far do you move the 8-pound effort?",
+  "options": [
+   "2 feet",
+   "40 feet",
+   "5 feet"
+  ],
+  "answer": 2,
+  "why": "Work 20 x 2 = 40. 40 / 8 = 5."
+ },
+ {
+  "id": "C32",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "You lift 18 pounds up 2 feet, then a machine lets you use 6 pounds. How far do you move the 6-pound effort?",
+  "options": [
+   "2 feet",
+   "6 feet",
+   "36 feet"
+  ],
+  "answer": 1,
+  "why": "Work 18 x 2 = 36. 36 / 6 = 6."
+ },
+ {
+  "id": "C33",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 6 pounds sits 2 steps from the fulcrum. The effort sits 3 steps away on the other side. What effort balances the lever?",
+  "options": [
+   "6 pounds",
+   "4 pounds",
+   "12 pounds"
+  ],
+  "answer": 1,
+  "why": "6 x 2 = E x 3, so E = 4."
+ },
+ {
+  "id": "C34",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 8 pounds sits 3 steps from the fulcrum. The effort sits 4 steps away on the other side. What effort balances the lever?",
+  "options": [
+   "24 pounds",
+   "6 pounds",
+   "8 pounds"
+  ],
+  "answer": 1,
+  "why": "8 x 3 = E x 4, so E = 6."
+ },
+ {
+  "id": "C35",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 9 pounds sits 2 steps from the fulcrum. The effort sits 6 steps away on the other side. What effort balances the lever?",
+  "options": [
+   "9 pounds",
+   "18 pounds",
+   "3 pounds"
+  ],
+  "answer": 2,
+  "why": "9 x 2 = E x 6, so E = 3."
+ },
+ {
+  "id": "C36",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 10 pounds sits 3 steps from the fulcrum. The effort sits 5 steps away on the other side. What effort balances the lever?",
+  "options": [
+   "6 pounds",
+   "10 pounds",
+   "30 pounds"
+  ],
+  "answer": 0,
+  "why": "10 x 3 = E x 5, so E = 6."
+ },
+ {
+  "id": "C37",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 12 pounds sits 1 steps from the fulcrum. The effort sits 4 steps away on the other side. What effort balances the lever?",
+  "options": [
+   "6 pounds",
+   "12 pounds",
+   "3 pounds"
+  ],
+  "answer": 2,
+  "why": "12 x 1 = E x 4, so E = 3."
+ },
+ {
+  "id": "C38",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 4 pounds sits 6 steps from the fulcrum. The effort sits 3 steps away on the other side. What effort balances the lever?",
+  "options": [
+   "8 pounds",
+   "24 pounds",
+   "4 pounds"
+  ],
+  "answer": 0,
+  "why": "4 x 6 = E x 3, so E = 8."
+ },
+ {
+  "id": "C39",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 15 pounds sits 2 steps from the fulcrum. The effort sits 6 steps away on the other side. What effort balances the lever?",
+  "options": [
+   "30 pounds",
+   "5 pounds",
+   "15 pounds"
+  ],
+  "answer": 1,
+  "why": "15 x 2 = E x 6, so E = 5."
+ },
+ {
+  "id": "C40",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 8 pounds is 1 steps from the fulcrum. An effort of 2 pounds balances it. How many steps from the fulcrum is the effort?",
+  "options": [
+   "8 steps",
+   "1 steps",
+   "4 steps"
+  ],
+  "answer": 2,
+  "why": "8 x 1 = 2 x 4."
+ },
+ {
+  "id": "C41",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 6 pounds is 4 steps from the fulcrum. An effort of 3 pounds balances it. How many steps from the fulcrum is the effort?",
+  "options": [
+   "8 steps",
+   "6 steps",
+   "4 steps"
+  ],
+  "answer": 0,
+  "why": "6 x 4 = 3 x 8."
+ },
+ {
+  "id": "C42",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 10 pounds is 2 steps from the fulcrum. An effort of 4 pounds balances it. How many steps from the fulcrum is the effort?",
+  "options": [
+   "5 steps",
+   "10 steps",
+   "2 steps"
+  ],
+  "answer": 0,
+  "why": "10 x 2 = 4 x 5."
+ },
+ {
+  "id": "C43",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 12 pounds is 2 steps from the fulcrum. An effort of 3 pounds balances it. How many steps from the fulcrum is the effort?",
+  "options": [
+   "2 steps",
+   "12 steps",
+   "8 steps"
+  ],
+  "answer": 2,
+  "why": "12 x 2 = 3 x 8."
+ },
+ {
+  "id": "C44",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A load of 9 pounds is 3 steps from the fulcrum. An effort of 3 pounds balances it. How many steps from the fulcrum is the effort?",
+  "options": [
+   "18 steps",
+   "3 steps",
+   "9 steps"
+  ],
+  "answer": 2,
+  "why": "9 x 3 = 3 x 9."
+ },
+ {
+  "id": "C45",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "An effort of 4 pounds sits 6 steps from the fulcrum and balances a load 2 steps away. How heavy is the load?",
+  "options": [
+   "12 pounds",
+   "4 pounds",
+   "10 pounds"
+  ],
+  "answer": 0,
+  "why": "4 x 6 = L x 2, so L = 12."
+ },
+ {
+  "id": "C46",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "An effort of 5 pounds sits 4 steps from the fulcrum and balances a load 2 steps away. How heavy is the load?",
+  "options": [
+   "9 pounds",
+   "10 pounds",
+   "5 pounds"
+  ],
+  "answer": 1,
+  "why": "5 x 4 = L x 2, so L = 10."
+ },
+ {
+  "id": "C47",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "An effort of 3 pounds sits 6 steps from the fulcrum and balances a load 3 steps away. How heavy is the load?",
+  "options": [
+   "3 pounds",
+   "6 pounds",
+   "9 pounds"
+  ],
+  "answer": 1,
+  "why": "3 x 6 = L x 3, so L = 6."
+ },
+ {
+  "id": "C48",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "An effort of 2 pounds sits 9 steps from the fulcrum and balances a load 3 steps away. How heavy is the load?",
+  "options": [
+   "11 pounds",
+   "2 pounds",
+   "6 pounds"
+  ],
+  "answer": 2,
+  "why": "2 x 9 = L x 3, so L = 6."
+ },
+ {
+  "id": "C49",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever has an effort arm of 6 cm and a load arm of 2 cm. What is its mechanical advantage?",
+  "options": [
+   "4",
+   "6",
+   "3"
+  ],
+  "answer": 2,
+  "why": "6 / 2 = 3."
+ },
+ {
+  "id": "C50",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever has an effort arm of 9 cm and a load arm of 3 cm. What is its mechanical advantage?",
+  "options": [
+   "3",
+   "6",
+   "9"
+  ],
+  "answer": 0,
+  "why": "9 / 3 = 3."
+ },
+ {
+  "id": "C51",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever has an effort arm of 10 cm and a load arm of 2 cm. What is its mechanical advantage?",
+  "options": [
+   "8",
+   "5",
+   "10"
+  ],
+  "answer": 1,
+  "why": "10 / 2 = 5."
+ },
+ {
+  "id": "C52",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever has an effort arm of 12 cm and a load arm of 4 cm. What is its mechanical advantage?",
+  "options": [
+   "3",
+   "8",
+   "12"
+  ],
+  "answer": 0,
+  "why": "12 / 4 = 3."
+ },
+ {
+  "id": "C53",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever has an effort arm of 8 cm and a load arm of 4 cm. What is its mechanical advantage?",
+  "options": [
+   "2",
+   "4",
+   "8"
+  ],
+  "answer": 0,
+  "why": "8 / 4 = 2."
+ },
+ {
+  "id": "C54",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever has an effort arm of 15 cm and a load arm of 3 cm. What is its mechanical advantage?",
+  "options": [
+   "15",
+   "12",
+   "5"
+  ],
+  "answer": 2,
+  "why": "15 / 3 = 5."
+ },
+ {
+  "id": "C55",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine takes a Force In of 3 pounds and gives a Force Out of 12 pounds. What is its mechanical advantage?",
+  "options": [
+   "3",
+   "9",
+   "4"
+  ],
+  "answer": 2,
+  "why": "12 / 3 = 4."
+ },
+ {
+  "id": "C56",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine takes a Force In of 5 pounds and gives a Force Out of 15 pounds. What is its mechanical advantage?",
+  "options": [
+   "10",
+   "3",
+   "5"
+  ],
+  "answer": 1,
+  "why": "15 / 5 = 3."
+ },
+ {
+  "id": "C57",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine takes a Force In of 4 pounds and gives a Force Out of 20 pounds. What is its mechanical advantage?",
+  "options": [
+   "16",
+   "5",
+   "4"
+  ],
+  "answer": 1,
+  "why": "20 / 4 = 5."
+ },
+ {
+  "id": "C58",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine takes a Force In of 2 pounds and gives a Force Out of 10 pounds. What is its mechanical advantage?",
+  "options": [
+   "2",
+   "8",
+   "5"
+  ],
+  "answer": 2,
+  "why": "10 / 2 = 5."
+ },
+ {
+  "id": "C59",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine takes a Force In of 6 pounds and gives a Force Out of 18 pounds. What is its mechanical advantage?",
+  "options": [
+   "12",
+   "3",
+   "6"
+  ],
+  "answer": 1,
+  "why": "18 / 6 = 3."
+ },
+ {
+  "id": "C60",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine has a mechanical advantage of 3. You push with 4 pounds. How big is the Force Out?",
+  "options": [
+   "7 pounds",
+   "4 pounds",
+   "12 pounds"
+  ],
+  "answer": 2,
+  "why": "4 x 3 = 12."
+ },
+ {
+  "id": "C61",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine has a mechanical advantage of 4. You push with 5 pounds. How big is the Force Out?",
+  "options": [
+   "9 pounds",
+   "20 pounds",
+   "5 pounds"
+  ],
+  "answer": 1,
+  "why": "5 x 4 = 20."
+ },
+ {
+  "id": "C62",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine has a mechanical advantage of 5. You push with 6 pounds. How big is the Force Out?",
+  "options": [
+   "11 pounds",
+   "6 pounds",
+   "30 pounds"
+  ],
+  "answer": 2,
+  "why": "6 x 5 = 30."
+ },
+ {
+  "id": "C63",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine has a mechanical advantage of 2. You push with 9 pounds. How big is the Force Out?",
+  "options": [
+   "18 pounds",
+   "11 pounds",
+   "9 pounds"
+  ],
+  "answer": 0,
+  "why": "9 x 2 = 18."
+ },
+ {
+  "id": "C64",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine has a mechanical advantage of 4 and gives a Force Out of 20 pounds. What Force In is needed?",
+  "options": [
+   "4 pounds",
+   "20 pounds",
+   "5 pounds"
+  ],
+  "answer": 2,
+  "why": "20 / 4 = 5."
+ },
+ {
+  "id": "C65",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine has a mechanical advantage of 5 and gives a Force Out of 25 pounds. What Force In is needed?",
+  "options": [
+   "5 pounds",
+   "10 pounds",
+   "25 pounds"
+  ],
+  "answer": 0,
+  "why": "25 / 5 = 5."
+ },
+ {
+  "id": "C66",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine has a mechanical advantage of 3 and gives a Force Out of 18 pounds. What Force In is needed?",
+  "options": [
+   "3 pounds",
+   "6 pounds",
+   "18 pounds"
+  ],
+  "answer": 1,
+  "why": "18 / 3 = 6."
+ },
+ {
+  "id": "C67",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ruler is used as a lever. The fulcrum is at the 6 inch mark, the load is at the 4 inch mark and you push at the 12 inch mark. A 6 pound load needs what effort?",
+  "options": [
+   "6 pounds",
+   "12 pounds",
+   "2 pounds"
+  ],
+  "answer": 2,
+  "why": "Load arm = 2, effort arm = 6. 6 x 2 = E x 6, so E = 2."
+ },
+ {
+  "id": "C68",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ruler is used as a lever. The fulcrum is at the 4 inch mark, the load is at the 2 inch mark and you push at the 10 inch mark. A 9 pound load needs what effort?",
+  "options": [
+   "18 pounds",
+   "9 pounds",
+   "3 pounds"
+  ],
+  "answer": 2,
+  "why": "Load arm = 2, effort arm = 6. 9 x 2 = E x 6, so E = 3."
+ },
+ {
+  "id": "C69",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ruler is used as a lever. The fulcrum is at the 3 inch mark, the load is at the 1 inch mark and you push at the 9 inch mark. A 12 pound load needs what effort?",
+  "options": [
+   "24 pounds",
+   "12 pounds",
+   "4 pounds"
+  ],
+  "answer": 2,
+  "why": "Load arm = 2, effort arm = 6. 12 x 2 = E x 6, so E = 4."
+ },
+ {
+  "id": "C70",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ruler is used as a lever. The fulcrum is at the 8 inch mark, the load is at the 6 inch mark and you push at the 12 inch mark. A 6 pound load needs what effort?",
+  "options": [
+   "12 pounds",
+   "6 pounds",
+   "3 pounds"
+  ],
+  "answer": 2,
+  "why": "Load arm = 2, effort arm = 4. 6 x 2 = E x 4, so E = 3."
+ },
+ {
+  "id": "C71",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "On a ruler lever the fulcrum is at 6 inches, the load at 4 inches and the effort at 12 inches. What is the mechanical advantage?",
+  "options": [
+   "6",
+   "3",
+   "2"
+  ],
+  "answer": 1,
+  "why": "Effort arm 6, load arm 2, 6 / 2 = 3."
+ },
+ {
+  "id": "C72",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "On a ruler lever the fulcrum is at 8 inches, the load at 6 inches and the effort at 12 inches. What is the mechanical advantage?",
+  "options": [
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 0,
+  "why": "Effort arm 4, load arm 2, 4 / 2 = 2."
+ },
+ {
+  "id": "C73",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "On a ruler lever the fulcrum is at 2 inches, the load at 1 inches and the effort at 10 inches. What is the mechanical advantage?",
+  "options": [
+   "1",
+   "8",
+   "9"
+  ],
+  "answer": 1,
+  "why": "Effort arm 8, load arm 1, 8 / 1 = 8."
+ },
+ {
+  "id": "C74",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp is 6 feet long and lifts a load 2 feet. What is its mechanical advantage?",
+  "options": [
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 1,
+  "why": "6 / 2 = 3."
+ },
+ {
+  "id": "C75",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp is 12 feet long and lifts a load 3 feet. What is its mechanical advantage?",
+  "options": [
+   "12",
+   "4",
+   "9"
+  ],
+  "answer": 1,
+  "why": "12 / 3 = 4."
+ },
+ {
+  "id": "C76",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp is 8 feet long and lifts a load 2 feet. What is its mechanical advantage?",
+  "options": [
+   "8",
+   "4",
+   "6"
+  ],
+  "answer": 1,
+  "why": "8 / 2 = 4."
+ },
+ {
+  "id": "C77",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp is 9 feet long and lifts a load 3 feet. What is its mechanical advantage?",
+  "options": [
+   "3",
+   "9",
+   "6"
+  ],
+  "answer": 0,
+  "why": "9 / 3 = 3."
+ },
+ {
+  "id": "C78",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp is 15 feet long and lifts a load 3 feet. What is its mechanical advantage?",
+  "options": [
+   "15",
+   "12",
+   "5"
+  ],
+  "answer": 2,
+  "why": "15 / 3 = 5."
+ },
+ {
+  "id": "C79",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp is 10 feet long and lifts a load 5 feet. What is its mechanical advantage?",
+  "options": [
+   "2",
+   "10",
+   "5"
+  ],
+  "answer": 0,
+  "why": "10 / 5 = 2."
+ },
+ {
+  "id": "C80",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp 6 feet long lifts a 12 pound box 2 feet. What push is needed?",
+  "options": [
+   "12 pounds",
+   "4 pounds",
+   "2 pounds"
+  ],
+  "answer": 1,
+  "why": "12 x 2 = push x 6, so push = 4."
+ },
+ {
+  "id": "C81",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp 10 feet long lifts a 30 pound box 2 feet. What push is needed?",
+  "options": [
+   "30 pounds",
+   "6 pounds",
+   "2 pounds"
+  ],
+  "answer": 1,
+  "why": "30 x 2 = push x 10, so push = 6."
+ },
+ {
+  "id": "C82",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp 12 feet long lifts a 20 pound box 3 feet. What push is needed?",
+  "options": [
+   "20 pounds",
+   "3 pounds",
+   "5 pounds"
+  ],
+  "answer": 2,
+  "why": "20 x 3 = push x 12, so push = 5."
+ },
+ {
+  "id": "C83",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp 12 feet long lifts a 16 pound box 3 feet. What push is needed?",
+  "options": [
+   "16 pounds",
+   "3 pounds",
+   "4 pounds"
+  ],
+  "answer": 2,
+  "why": "16 x 3 = push x 12, so push = 4."
+ },
+ {
+  "id": "C84",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A ramp 8 feet long lifts a 24 pound box 2 feet. What push is needed?",
+  "options": [
+   "6 pounds",
+   "24 pounds",
+   "2 pounds"
+  ],
+  "answer": 0,
+  "why": "24 x 2 = push x 8, so push = 6."
+ },
+ {
+  "id": "C85",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wedge is 8 inches long and 2 inches wide at the thick end. What is its mechanical advantage?",
+  "options": [
+   "6",
+   "4",
+   "8"
+  ],
+  "answer": 1,
+  "why": "8 / 2 = 4."
+ },
+ {
+  "id": "C86",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wedge is 6 inches long and 2 inches wide at the thick end. What is its mechanical advantage?",
+  "options": [
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "why": "6 / 2 = 3."
+ },
+ {
+  "id": "C87",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wedge is 12 inches long and 3 inches wide at the thick end. What is its mechanical advantage?",
+  "options": [
+   "4",
+   "9",
+   "12"
+  ],
+  "answer": 0,
+  "why": "12 / 3 = 4."
+ },
+ {
+  "id": "C88",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wedge is 10 inches long and 2 inches wide at the thick end. What is its mechanical advantage?",
+  "options": [
+   "8",
+   "10",
+   "5"
+  ],
+  "answer": 2,
+  "why": "10 / 2 = 5."
+ },
+ {
+  "id": "C89",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "The threads of a screw are 2 mm apart. How many turns move it 8 mm into wood?",
+  "options": [
+   "6 turns",
+   "8 turns",
+   "4 turns"
+  ],
+  "answer": 2,
+  "why": "8 / 2 = 4."
+ },
+ {
+  "id": "C90",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "The threads of a screw are 3 mm apart. How many turns move it 12 mm into wood?",
+  "options": [
+   "9 turns",
+   "4 turns",
+   "12 turns"
+  ],
+  "answer": 1,
+  "why": "12 / 3 = 4."
+ },
+ {
+  "id": "C91",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "The threads of a screw are 2 mm apart. How many turns move it 10 mm into wood?",
+  "options": [
+   "8 turns",
+   "5 turns",
+   "10 turns"
+  ],
+  "answer": 1,
+  "why": "10 / 2 = 5."
+ },
+ {
+  "id": "C92",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "The threads of a screw are 4 mm apart. How many turns move it 12 mm into wood?",
+  "options": [
+   "12 turns",
+   "3 turns",
+   "8 turns"
+  ],
+  "answer": 1,
+  "why": "12 / 4 = 3."
+ },
+ {
+  "id": "C93",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "The threads of a screw are 5 mm apart. How many turns move it 10 mm into wood?",
+  "options": [
+   "5 turns",
+   "10 turns",
+   "2 turns"
+  ],
+  "answer": 2,
+  "why": "10 / 5 = 2."
+ },
+ {
+  "id": "C94",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A screw with threads 2 mm apart is turned 5 times. How far does it move in?",
+  "options": [
+   "2 mm",
+   "10 mm",
+   "7 mm"
+  ],
+  "answer": 1,
+  "why": "2 x 5 = 10."
+ },
+ {
+  "id": "C95",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A screw with threads 3 mm apart is turned 4 times. How far does it move in?",
+  "options": [
+   "3 mm",
+   "12 mm",
+   "7 mm"
+  ],
+  "answer": 1,
+  "why": "3 x 4 = 12."
+ },
+ {
+  "id": "C96",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A screw with threads 4 mm apart is turned 3 times. How far does it move in?",
+  "options": [
+   "12 mm",
+   "7 mm",
+   "4 mm"
+  ],
+  "answer": 0,
+  "why": "4 x 3 = 12."
+ },
+ {
+  "id": "C97",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A screw with threads 2 mm apart is turned 6 times. How far does it move in?",
+  "options": [
+   "12 mm",
+   "2 mm",
+   "8 mm"
+  ],
+  "answer": 0,
+  "why": "2 x 6 = 12."
+ },
+ {
+  "id": "C98",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel has a radius of 6 inches and its axle has a radius of 2 inches. What is the mechanical advantage?",
+  "options": [
+   "4",
+   "6",
+   "3"
+  ],
+  "answer": 2,
+  "why": "6 / 2 = 3."
+ },
+ {
+  "id": "C99",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel has a radius of 8 inches and its axle has a radius of 2 inches. What is the mechanical advantage?",
+  "options": [
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": 0,
+  "why": "8 / 2 = 4."
+ },
+ {
+  "id": "C100",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel has a radius of 9 inches and its axle has a radius of 3 inches. What is the mechanical advantage?",
+  "options": [
+   "3",
+   "9",
+   "6"
+  ],
+  "answer": 0,
+  "why": "9 / 3 = 3."
+ },
+ {
+  "id": "C101",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel has a radius of 10 inches and its axle has a radius of 2 inches. What is the mechanical advantage?",
+  "options": [
+   "8",
+   "5",
+   "10"
+  ],
+  "answer": 1,
+  "why": "10 / 2 = 5."
+ },
+ {
+  "id": "C102",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel has a radius of 12 inches and its axle has a radius of 3 inches. What is the mechanical advantage?",
+  "options": [
+   "9",
+   "4",
+   "12"
+  ],
+  "answer": 1,
+  "why": "12 / 3 = 4."
+ },
+ {
+  "id": "C103",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel has a radius of 5 inches and its axle has a radius of 1 inches. What is the mechanical advantage?",
+  "options": [
+   "4",
+   "5",
+   "1"
+  ],
+  "answer": 1,
+  "why": "5 / 1 = 5."
+ },
+ {
+  "id": "C104",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel is 10 inches across and its axle is 2 inches across. What is the mechanical advantage?",
+  "options": [
+   "10",
+   "5",
+   "8"
+  ],
+  "answer": 1,
+  "why": "10 / 2 = 5, using both diameters."
+ },
+ {
+  "id": "C105",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel is 12 inches across and its axle is 4 inches across. What is the mechanical advantage?",
+  "options": [
+   "8",
+   "3",
+   "12"
+  ],
+  "answer": 1,
+  "why": "12 / 4 = 3, using both diameters."
+ },
+ {
+  "id": "C106",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel is 8 inches across and its axle is 2 inches across. What is the mechanical advantage?",
+  "options": [
+   "6",
+   "8",
+   "4"
+  ],
+  "answer": 2,
+  "why": "8 / 2 = 4, using both diameters."
+ },
+ {
+  "id": "C107",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel is 15 inches across and its axle is 3 inches across. What is the mechanical advantage?",
+  "options": [
+   "15",
+   "12",
+   "5"
+  ],
+  "answer": 2,
+  "why": "15 / 3 = 5, using both diameters."
+ },
+ {
+  "id": "C108",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel and axle has a mechanical advantage of 4. It lifts a 20 pound load. What effort is needed?",
+  "options": [
+   "20 pounds",
+   "5 pounds",
+   "4 pounds"
+  ],
+  "answer": 1,
+  "why": "20 / 4 = 5."
+ },
+ {
+  "id": "C109",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel and axle has a mechanical advantage of 3. It lifts a 18 pound load. What effort is needed?",
+  "options": [
+   "18 pounds",
+   "6 pounds",
+   "3 pounds"
+  ],
+  "answer": 1,
+  "why": "18 / 3 = 6."
+ },
+ {
+  "id": "C110",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel and axle has a mechanical advantage of 5. It lifts a 30 pound load. What effort is needed?",
+  "options": [
+   "6 pounds",
+   "5 pounds",
+   "30 pounds"
+  ],
+  "answer": 0,
+  "why": "30 / 5 = 6."
+ },
+ {
+  "id": "C111",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "2 rope strands hold up a 10 pound load. How much pull is needed?",
+  "options": [
+   "10 pounds",
+   "2 pounds",
+   "5 pounds"
+  ],
+  "answer": 2,
+  "why": "10 / 2 = 5."
+ },
+ {
+  "id": "C112",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "3 rope strands hold up a 12 pound load. How much pull is needed?",
+  "options": [
+   "12 pounds",
+   "3 pounds",
+   "4 pounds"
+  ],
+  "answer": 2,
+  "why": "12 / 3 = 4."
+ },
+ {
+  "id": "C113",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "4 rope strands hold up a 20 pound load. How much pull is needed?",
+  "options": [
+   "4 pounds",
+   "5 pounds",
+   "20 pounds"
+  ],
+  "answer": 1,
+  "why": "20 / 4 = 5."
+ },
+ {
+  "id": "C114",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "3 rope strands hold up a 18 pound load. How much pull is needed?",
+  "options": [
+   "3 pounds",
+   "18 pounds",
+   "6 pounds"
+  ],
+  "answer": 2,
+  "why": "18 / 3 = 6."
+ },
+ {
+  "id": "C115",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "2 rope strands hold up a 14 pound load. How much pull is needed?",
+  "options": [
+   "14 pounds",
+   "7 pounds",
+   "2 pounds"
+  ],
+  "answer": 1,
+  "why": "14 / 2 = 7."
+ },
+ {
+  "id": "C116",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "4 rope strands hold up a 24 pound load. How much pull is needed?",
+  "options": [
+   "4 pounds",
+   "24 pounds",
+   "6 pounds"
+  ],
+  "answer": 2,
+  "why": "24 / 4 = 6."
+ },
+ {
+  "id": "C117",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "5 rope strands hold up a 25 pound load. How much pull is needed?",
+  "options": [
+   "10 pounds",
+   "5 pounds",
+   "25 pounds"
+  ],
+  "answer": 1,
+  "why": "25 / 5 = 5."
+ },
+ {
+  "id": "C118",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A pulley system has 3 strands holding the load. You pull with 5 pounds. How heavy a load can you lift?",
+  "options": [
+   "15 pounds",
+   "5 pounds",
+   "8 pounds"
+  ],
+  "answer": 0,
+  "why": "5 x 3 = 15."
+ },
+ {
+  "id": "C119",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A pulley system has 4 strands holding the load. You pull with 3 pounds. How heavy a load can you lift?",
+  "options": [
+   "12 pounds",
+   "7 pounds",
+   "3 pounds"
+  ],
+  "answer": 0,
+  "why": "3 x 4 = 12."
+ },
+ {
+  "id": "C120",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A pulley system has 2 strands holding the load. You pull with 8 pounds. How heavy a load can you lift?",
+  "options": [
+   "8 pounds",
+   "16 pounds",
+   "10 pounds"
+  ],
+  "answer": 1,
+  "why": "8 x 2 = 16."
+ },
+ {
+  "id": "C121",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A pulley system has 5 strands holding the load. You pull with 4 pounds. How heavy a load can you lift?",
+  "options": [
+   "20 pounds",
+   "4 pounds",
+   "9 pounds"
+  ],
+  "answer": 0,
+  "why": "4 x 5 = 20."
+ },
+ {
+  "id": "C122",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "2 strands hold up a load. The load rises 3 feet. How much rope do you pull?",
+  "options": [
+   "3 feet",
+   "6 feet",
+   "5 feet"
+  ],
+  "answer": 1,
+  "why": "2 x 3 = 6."
+ },
+ {
+  "id": "C123",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "3 strands hold up a load. The load rises 2 feet. How much rope do you pull?",
+  "options": [
+   "5 feet",
+   "6 feet",
+   "2 feet"
+  ],
+  "answer": 1,
+  "why": "3 x 2 = 6."
+ },
+ {
+  "id": "C124",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "3 strands hold up a load. The load rises 4 feet. How much rope do you pull?",
+  "options": [
+   "7 feet",
+   "12 feet",
+   "4 feet"
+  ],
+  "answer": 1,
+  "why": "3 x 4 = 12."
+ },
+ {
+  "id": "C125",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "4 strands hold up a load. The load rises 2 feet. How much rope do you pull?",
+  "options": [
+   "8 feet",
+   "6 feet",
+   "2 feet"
+  ],
+  "answer": 0,
+  "why": "4 x 2 = 8."
+ },
+ {
+  "id": "C126",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "2 strands hold up a load. The load rises 5 feet. How much rope do you pull?",
+  "options": [
+   "7 feet",
+   "10 feet",
+   "5 feet"
+  ],
+  "answer": 1,
+  "why": "2 x 5 = 10."
+ },
+ {
+  "id": "C127",
+  "topic": "simple-machines",
+  "handout": "00",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Which one is work in science?",
+  "options": [
+   "pushing on a wall that does not move",
+   "pushing a box across the floor",
+   "holding a box still in your arms"
+  ],
+  "answer": 1,
+  "why": "Work needs a force that moves something."
+ },
+ {
+  "id": "C128",
+  "topic": "simple-machines",
+  "handout": "00",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine cannot:",
+  "options": [
+   "make a push smaller",
+   "give you more work out than you put in",
+   "change the direction of a force"
+  ],
+  "answer": 1,
+  "why": "An ideal machine gives out the same work it takes in."
+ },
+ {
+  "id": "C129",
+  "topic": "simple-machines",
+  "handout": "00",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Which of these does a machine NOT change in an ideal case?",
+  "options": [
+   "the direction of the force",
+   "the size of the force",
+   "the amount of work"
+  ],
+  "answer": 2,
+  "why": "Work in equals work out."
+ },
+ {
+  "id": "C130",
+  "topic": "simple-machines",
+  "handout": "00",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "You push a heavy cart but it does not move. How much work did you do on the cart?",
+  "options": [
+   "a lot",
+   "the same as pushing it far",
+   "none"
+  ],
+  "answer": 2,
+  "why": "Distance is zero, so work is zero."
+ },
+ {
+  "id": "C131",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Two children of the same weight sit on a seesaw. One sits farther from the middle. Which side goes down?",
+  "options": [
+   "the side with the farther child",
+   "the side with the closer child",
+   "neither, it balances"
+  ],
+  "answer": 0,
+  "why": "A longer arm gives more turning force."
+ },
+ {
+  "id": "C132",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever balances. If you move the effort farther from the fulcrum, you need:",
+  "options": [
+   "the same effort",
+   "more effort",
+   "less effort"
+  ],
+  "answer": 2,
+  "why": "A longer effort arm makes the push smaller."
+ },
+ {
+  "id": "C133",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Where is the fulcrum of a pair of scissors?",
+  "options": [
+   "at the ends of the handles",
+   "at the tips of the blades",
+   "at the screw between the blades"
+  ],
+  "answer": 2,
+  "why": "The blades turn around the screw."
+ },
+ {
+  "id": "C134",
+  "topic": "simple-machines",
+  "handout": "01",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "To lift a heavy rock with a long bar, where should the fulcrum sit?",
+  "options": [
+   "close to your hands",
+   "at your hands",
+   "close to the rock"
+  ],
+  "answer": 2,
+  "why": "A short load arm and long effort arm make it easiest."
+ },
+ {
+  "id": "C135",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever whose load is between the fulcrum and the effort always has an effort:",
+  "options": [
+   "smaller than the load",
+   "equal to the load",
+   "bigger than the load"
+  ],
+  "answer": 0,
+  "why": "The effort arm is longer, so this second class lever needs less push."
+ },
+ {
+  "id": "C136",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever whose effort is between the fulcrum and the load always needs an effort:",
+  "options": [
+   "smaller than the load",
+   "equal to the load",
+   "bigger than the load"
+  ],
+  "answer": 2,
+  "why": "The effort arm is shorter than the load arm."
+ },
+ {
+  "id": "C137",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A fishing rod: the bottom hand is the fulcrum, the top hand pushes in the middle, and the fish pulls at the tip. Which class?",
+  "options": [
+   "second class",
+   "first class",
+   "third class"
+  ],
+  "answer": 2,
+  "why": "The effort is in the middle."
+ },
+ {
+  "id": "C138",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A nutcracker has the nut between the hinge and your hand. Which class?",
+  "options": [
+   "second class",
+   "first class",
+   "third class"
+  ],
+  "answer": 0,
+  "why": "The load is in the middle."
+ },
+ {
+  "id": "C139",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A broom: one hand at the top, one hand pushing in the middle, bristles at the bottom. Which class?",
+  "options": [
+   "third class",
+   "second class",
+   "first class"
+  ],
+  "answer": 0,
+  "why": "The effort is in the middle."
+ },
+ {
+  "id": "C140",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A seesaw with the fulcrum in the middle is which class?",
+  "options": [
+   "third class",
+   "second class",
+   "first class"
+  ],
+  "answer": 2,
+  "why": "The fulcrum is in the middle."
+ },
+ {
+  "id": "C141",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine has a mechanical advantage of 1. It:",
+  "options": [
+   "makes the force smaller",
+   "only changes the direction of the force",
+   "makes the force 2 times bigger"
+  ],
+  "answer": 1,
+  "why": "MA 1 means Force Out equals Force In."
+ },
+ {
+  "id": "C142",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine has a mechanical advantage less than 1. The effort needed is:",
+  "options": [
+   "bigger than the load",
+   "smaller than the load",
+   "zero"
+  ],
+  "answer": 0,
+  "why": "The machine trades force for distance or speed."
+ },
+ {
+  "id": "C143",
+  "topic": "simple-machines",
+  "handout": "03",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever has an effort arm of 3 cm and a load arm of 6 cm. What is its mechanical advantage?",
+  "options": [
+   "3",
+   "2",
+   "1/2"
+  ],
+  "answer": 2,
+  "why": "3 divided by 6 is 1/2."
+ },
+ {
+  "id": "C144",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Which stays still while you use it?",
+  "options": [
+   "an inclined plane",
+   "a wedge",
+   "both"
+  ],
+  "answer": 0,
+  "why": "A wedge moves, a ramp does not."
+ },
+ {
+  "id": "C145",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Two wedges are the same width. One is longer. The longer wedge needs:",
+  "options": [
+   "the same force",
+   "less force",
+   "more force"
+  ],
+  "answer": 1,
+  "why": "A long, thin wedge has a bigger mechanical advantage."
+ },
+ {
+  "id": "C146",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "To lift a box 2 feet, you can use a 4 foot ramp or an 8 foot ramp. Which needs less push?",
+  "options": [
+   "the 8 foot ramp",
+   "the same",
+   "the 4 foot ramp"
+  ],
+  "answer": 0,
+  "why": "Longer ramp, gentler slope."
+ },
+ {
+  "id": "C147",
+  "topic": "simple-machines",
+  "handout": "04",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A longer ramp makes the push smaller. What gets larger?",
+  "options": [
+   "the distance you push",
+   "the work done",
+   "the height"
+  ],
+  "answer": 0,
+  "why": "The trade is force for distance."
+ },
+ {
+  "id": "C148",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Screw A has threads 1 mm apart. Screw B has threads 3 mm apart. Both go in 6 mm. Which needs more turns?",
+  "options": [
+   "screw B",
+   "screw A",
+   "both need the same"
+  ],
+  "answer": 1,
+  "why": "Closer threads need more turns."
+ },
+ {
+  "id": "C149",
+  "topic": "simple-machines",
+  "handout": "05",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A screw's thread is like a:",
+  "options": [
+   "wheel around a rope",
+   "lever on a pivot",
+   "ramp wound around a rod"
+  ],
+  "answer": 2,
+  "why": "The spiral thread acts like a long gentle slope."
+ },
+ {
+  "id": "C150",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A wheel is made bigger and the axle stays the same. The job becomes:",
+  "options": [
+   "harder",
+   "the same",
+   "easier"
+  ],
+  "answer": 2,
+  "why": "Bigger wheel, bigger mechanical advantage."
+ },
+ {
+  "id": "C151",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A car wheel spins freely on an axle that stays still. At the event this is:",
+  "options": [
+   "not a wheel and axle",
+   "a pulley",
+   "a wheel and axle"
+  ],
+  "answer": 0,
+  "why": "A wheel that turns on a fixed axle is not a wheel and axle."
+ },
+ {
+  "id": "C152",
+  "topic": "simple-machines",
+  "handout": "06",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "When you turn a wheel and axle by the wheel, the effort moves:",
+  "options": [
+   "less than the load",
+   "the same as the load",
+   "farther than the load"
+  ],
+  "answer": 2,
+  "why": "The wheel's edge travels a larger circle."
+ },
+ {
+  "id": "C153",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A movable pulley moves:",
+  "options": [
+   "down while the load goes up",
+   "up with the load",
+   "not at all"
+  ],
+  "answer": 1,
+  "why": "It is attached to the load."
+ },
+ {
+  "id": "C154",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A fixed pulley has a mechanical advantage of:",
+  "options": [
+   "1",
+   "0",
+   "2"
+  ],
+  "answer": 0,
+  "why": "It only changes direction."
+ },
+ {
+  "id": "C155",
+  "topic": "simple-machines",
+  "handout": "07",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Which gives a pulley system a mechanical advantage above 1?",
+  "options": [
+   "a longer rope",
+   "more strands holding the load",
+   "a bigger rope"
+  ],
+  "answer": 1,
+  "why": "The advantage equals the number of strands."
+ },
+ {
+  "id": "C156",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "At the event, a screw is also an inclined plane.",
+  "options": [
+   "false, it is just a screw",
+   "true, always",
+   "true, if it is long"
+  ],
+  "answer": 0,
+  "why": "The rules never count a screw as an inclined plane."
+ },
+ {
+  "id": "C157",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A pulley is also a wheel and axle:",
+  "options": [
+   "only if the object has a separate wheel and axle",
+   "always",
+   "never"
+  ],
+  "answer": 0,
+  "why": "Count the extra machine only if it really exists."
+ },
+ {
+  "id": "C158",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "How many different simple machines are in a pair of scissors?",
+  "options": [
+   "3",
+   "1",
+   "2"
+  ],
+  "answer": 2,
+  "why": "Lever and wedge."
+ },
+ {
+  "id": "C159",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "What do we call two or more simple machines working together?",
+  "options": [
+   "an ideal machine",
+   "a fixed machine",
+   "a compound machine"
+  ],
+  "answer": 2,
+  "why": "Compound means combined."
+ },
+ {
+  "id": "C160",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Which one moves into the material it is used on?",
+  "options": [
+   "a fulcrum",
+   "a wedge",
+   "an inclined plane"
+  ],
+  "answer": 1,
+  "why": "A ramp stays still, a wedge moves."
+ },
+ {
+  "id": "C161",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "How many different simple machines does the event use?",
+  "options": [
+   "12",
+   "6",
+   "3"
+  ],
+  "answer": 1,
+  "why": "Lever, inclined plane, pulley, screw, wheel and axle, wedge."
+ },
+ {
+  "id": "C162",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Two ramps lift the same box the same height. One is long and one is short. The ideal work done is:",
+  "options": [
+   "more on the long ramp",
+   "the same",
+   "more on the short ramp"
+  ],
+  "answer": 1,
+  "why": "An ideal machine does the same work."
+ },
+ {
+  "id": "C163",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A machine makes the force smaller. What also happens?",
+  "options": [
+   "the work gets smaller",
+   "you move farther",
+   "you move less"
+  ],
+  "answer": 1,
+  "why": "Work stays the same, so distance grows."
+ },
+ {
+  "id": "C164",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "The ideal machine rule is:",
+  "options": [
+   "force in equals force out",
+   "work in equals work out",
+   "distance in equals distance out"
+  ],
+  "answer": 1,
+  "why": "No work is created or lost."
+ },
+ {
+  "id": "C165",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Which formula gives work?",
+  "options": [
+   "Distance / Force",
+   "Force + Distance",
+   "Force x Distance"
+  ],
+  "answer": 2,
+  "why": "Work = F x D."
+ },
+ {
+  "id": "C166",
+  "topic": "simple-machines",
+  "handout": "09",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A lever's effort end moves farther than the load end. Compared with the load, the effort is:",
+  "options": [
+   "the same",
+   "bigger",
+   "smaller"
+  ],
+  "answer": 2,
+  "why": "Longer distance, smaller force."
+ },
+ {
+  "id": "C167",
+  "topic": "simple-machines",
+  "handout": "10",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A station has 10 questions and lasts 2 minutes. About how many seconds per question?",
+  "options": [
+   "30",
+   "20",
+   "12"
+  ],
+  "answer": 2,
+  "why": "120 / 10 = 12."
+ },
+ {
+  "id": "C168",
+  "topic": "simple-machines",
+  "handout": "10",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "At a station, if you are stuck on a question, the best idea is to:",
+  "options": [
+   "choose your best answer and move on",
+   "wait until time runs out",
+   "stop and ask for help"
+  ],
+  "answer": 0,
+  "why": "Time is short, so keep going."
+ },
+ {
+  "id": "I54",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "Garden shears have two handles joined at a pivot and two sharp blades. Which machines do they use?",
+  "options": [
+   "wheel and axle and screw",
+   "lever and wedge",
+   "pulley and screw"
+  ],
+  "answer": 1,
+  "why": "The handles are levers and the blades are wedges."
+ },
+ {
+  "id": "I55",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "identify",
+  "points": 1,
+  "machine": "lever",
+  "question": "A wheelbarrow carries a load between its wheel and its handles. The wheel turns on a fixed axle. The wheelbarrow is a:",
+  "options": [
+   "wheel and axle",
+   "pulley",
+   "lever"
+  ],
+  "answer": 2,
+  "why": "At the event it is a second class lever, because the wheel turns on an axle that stays still."
+ },
+ {
+  "id": "I56",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "identify",
+  "points": 1,
+  "machine": "wheel and axle",
+  "question": "A hand-cranked can opener has a crank that turns and a cutting wheel that cuts the lid. The crank is a:",
+  "options": [
+   "pulley",
+   "screw",
+   "wheel and axle"
+  ],
+  "answer": 2,
+  "why": "A crank turning a shaft is a wheel and axle."
+ },
+ {
+  "id": "C169",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "To find every simple machine in a tool, the first step is to:",
+  "options": [
+   "guess from the name",
+   "list the parts that move",
+   "count the screws only"
+  ],
+  "answer": 1,
+  "why": "Check each moving part against the six machines."
+ },
+ {
+  "id": "C170",
+  "topic": "simple-machines",
+  "handout": "08",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A bicycle wheel turns on an axle that does not turn with it. At the event this is:",
+  "options": [
+   "a wheel and axle",
+   "a screw",
+   "not a wheel and axle"
+  ],
+  "answer": 2,
+  "why": "The axle must turn with the wheel."
+ },
+ {
+  "id": "C171",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "An oar: your hands pull the handle end, the oarlock is in the middle and the blade pushes the water at the other end. Which class?",
+  "options": [
+   "first class",
+   "third class",
+   "second class"
+  ],
+  "answer": 0,
+  "why": "The fulcrum (oarlock) is in the middle."
+ },
+ {
+  "id": "C172",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Tongs have the fulcrum at one end, the food at the other end and your fingers squeezing in the middle. Which class?",
+  "options": [
+   "first class",
+   "third class",
+   "second class"
+  ],
+  "answer": 1,
+  "why": "The effort is in the middle."
+ },
+ {
+  "id": "C173",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "A bottle opener has its tip on the cap top, the cap edge next to it and your hand at the far end. Which class?",
+  "options": [
+   "second class",
+   "third class",
+   "first class"
+  ],
+  "answer": 0,
+  "why": "The load is between the fulcrum and the effort."
+ },
+ {
+  "id": "C174",
+  "topic": "simple-machines",
+  "handout": "02",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Pliers have a pivot between the handles and the jaws. Which class?",
+  "options": [
+   "second class",
+   "first class",
+   "third class"
+  ],
+  "answer": 1,
+  "why": "The fulcrum is in the middle."
+ },
+ {
+  "id": "C175",
+  "topic": "simple-machines",
+  "handout": "00",
+  "kind": "concept",
+  "points": 2,
+  "machine": null,
+  "question": "Lifting a 5 pound bag onto a shelf is work because:",
+  "options": [
+   "the bag moves in the direction of the lift",
+   "you used your muscles",
+   "the bag is heavy"
+  ],
+  "answer": 0,
+  "why": "Work needs a force and movement."
+ }
+]

@@ -1,0 +1,133 @@
+{
+ "id": "simple-machines",
+ "title": "Simple Machines",
+ "blurb": "Levers, ramps, wedges, screws, wheels and pulleys. Practice for the 3rd grade Science Olympiad.",
+ "byline": "Niharika Kolluri | Coach, Bemis Elementary School, Troy, Michigan",
+ "handouts": [
+  {
+   "n": "00",
+   "title": "What Is Work?",
+   "file": "handouts/Handout00_What_Is_Work.pdf",
+   "game": "Ramp and Pulley Lab"
+  },
+  {
+   "n": "01",
+   "title": "Where Is the Fulcrum?",
+   "file": "handouts/Handout01_Where_Is_the_Fulcrum.pdf",
+   "game": "Lever Balance"
+  },
+  {
+   "n": "02",
+   "title": "Three Kinds of Levers",
+   "file": "handouts/Handout02_Three_Kinds_of_Levers.pdf",
+   "game": "Machine Detective"
+  },
+  {
+   "n": "03",
+   "title": "How Many Times Easier?",
+   "file": "handouts/Handout03_How_Many_Times_Easier.pdf",
+   "game": "Lever Balance"
+  },
+  {
+   "n": "04",
+   "title": "Ramp or Wedge?",
+   "file": "handouts/Handout04_Ramp_or_Wedge.pdf",
+   "game": "Machine Detective"
+  },
+  {
+   "n": "05",
+   "title": "The Screw",
+   "file": "handouts/Handout05_The_Screw.pdf",
+   "game": "Ramp and Pulley Lab"
+  },
+  {
+   "n": "06",
+   "title": "Why Is the Doorknob Big?",
+   "file": "handouts/Handout06_Why_Is_the_Doorknob_Big.pdf",
+   "game": "Machine Detective"
+  },
+  {
+   "n": "07",
+   "title": "Pulling Rope the Easy Way",
+   "file": "handouts/Handout07_Pulling_Rope_the_Easy_Way.pdf",
+   "game": "Ramp and Pulley Lab"
+  },
+  {
+   "n": "08",
+   "title": "Many Machines in One",
+   "file": "handouts/Handout08_Many_Machines_in_One.pdf",
+   "game": "Machine Detective"
+  },
+  {
+   "n": "09",
+   "title": "What Do Machines Trade?",
+   "file": "handouts/Handout09_What_Do_Machines_Trade.pdf",
+   "game": "Ramp and Pulley Lab"
+  },
+  {
+   "n": "10",
+   "title": "Station Day",
+   "file": "handouts/Handout10_Station_Day.pdf",
+   "game": "Station Quiz"
+  }
+ ],
+ "games": [
+  {
+   "title": "Machine Detective",
+   "file": "games/detective.html",
+   "desc": "Name the machine in 10 cases."
+  },
+  {
+   "title": "Lever Balance",
+   "file": "games/lever.html",
+   "desc": "Balance the beam. Find the missing weight or distance."
+  },
+  {
+   "title": "Ramp and Pulley Lab",
+   "file": "games/lab.html",
+   "desc": "Change a ramp or pulley and watch the push change. Then solve 5 challenges."
+  },
+  {
+   "title": "Station Quiz",
+   "file": "games/station.html",
+   "desc": "Ten questions in two minutes, like the real event."
+  }
+ ],
+ "adult": [
+  {
+   "title": "Coach Guide",
+   "file": "adult/Coach_Guide.pdf",
+   "desc": "Eleven 45-minute sessions, materials, common mistakes."
+  },
+  {
+   "title": "Parent Page",
+   "file": "adult/Parent_Page.pdf",
+   "desc": "A ten-minute routine and what to say when your child is stuck."
+  },
+  {
+   "title": "Station Setup Kit",
+   "file": "adult/Station_Setup_Kit.pdf",
+   "desc": "Ten stations from household objects, scoring and a score sheet."
+  },
+  {
+   "title": "Practice Stations (print)",
+   "file": "adult/Practice_Stations.pdf",
+   "desc": "Ten printable stations of ten questions each."
+  },
+  {
+   "title": "Answer Key",
+   "file": "adult/Answer_Key.pdf",
+   "desc": "Answers with a reason for every practice question."
+  },
+  {
+   "title": "Question Bank",
+   "file": "adult/Question_Bank.pdf",
+   "desc": "All 231 questions with answers."
+  },
+  {
+   "title": "Add a topic",
+   "file": "adult/add-a-topic.html",
+   "desc": "How to reuse this site for another topic."
+  }
+ ]
+}

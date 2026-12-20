@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Station Quiz</title><link rel="stylesheet" href="../../../web/style.css"></head>
+<body>
+<main class="wrap" id="main"><p>Loading...</p></main>
+<script type="module">
+import { $, el, mountHeader, mountFooter, loadBank, newSeed, starHtml, award, getStars } from '../../../web/app.js';
+import { loadEngine } from '../../../web/engine.js';
+mountHeader({ title: 'Station Quiz', backHref: '../index.html', backLabel: 'Simple Machines' });
+const main = $('#main');
+const [engine, bank] = await Promise.all([loadEngine(), loadBank('../bank/questions.json')]);
+mountFooter(engine);
+const byId = Object.fromEntries(bank.list.map((q) => [q.id, q]));
+const SECONDS = 120;
+let ids, answers, i, left, timer;
+
+function intro() {
+  main.innerHTML = `<div class="card"><h2>2-minute station</h2><p>Ten questions, two minutes, like the real event. Questions 1 to 5 name machines (1 point each). Questions 6 to 10 test ideas (2 points each). The best score is 15.</p><p class="note">Best so far: ${starHtml(getStars('station'))}</p></div>`;
+  const b = el('button', { className: 'btn' }, 'Start the clock');
+  b.addEventListener('click', start); main.append(b);
+}
+function start() {
+  ids = JSON.parse(engine.pick_station(bank.text, newSeed()));
+  answers = ids.map(() => -1); i = 0; left = SECONDS;
+  clearInterval(timer);
+  timer = setInterval(() => { left--; paintTimer(); if (left <= 0) finish(); }, 1000);
+  show();
+}
+function paintTimer() {
+  const t = $('#tm'); if (!t) return;
+  t.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0');
+  t.classList.toggle('low', left <= 20);
+}
+function show() {
+  const q = byId[ids[i]];
+  main.innerHTML = '';
+  main.append(el('div', { className: 'row' }, `<span class="kind">Question ${i + 1} of 10 · ${q.points} point${q.points > 1 ? 's' : ''}</span><span class="timer" id="tm"></span>`));
+  main.append(el('div', { className: 'bar' }, `<i style="width:${(i / 10) * 100}%"></i>`));
+  main.append(el('h2', {}, q.question));
+  const opts = el('div', { className: 'opts' });
+  q.options.forEach((o, k) => {
+    const b = el('button', { className: 'opt' }, o);
+    b.addEventListener('click', () => { answers[i] = k; i++; i < 10 ? show() : finish(); });
+    opts.append(b);
+  });
+  main.append(opts);
+  paintTimer();
+}
+function finish() {
+  clearInterval(timer);
+  const s = JSON.parse(engine.score_station(bank.text, JSON.stringify(ids), JSON.stringify(answers)));
+  const stars = engine.stars_for(s.total, 15);
+  award('station', stars);
+  const letters = 'ABC';
+  const rows = ids.map((id, n) => {
+    const q = byId[id]; const a = answers[n];
+    const ok = a === q.answer;
+    return `<tr><td>${n + 1}</td><td>${q.question}<br><span class="note">${a < 0 ? 'No answer' : 'You: ' + q.options[a]}${ok ? '' : ' · Answer: ' + q.options[q.answer]}</span><br><span class="note">${q.why}</span></td><td>${ok ? '✔' : '✘'}</td></tr>`;
+  }).join('');
+  main.innerHTML = `<div class="card"><h2>Time!</h2><p>Identify: <b>${s.identify}</b> of 5 &nbsp; Concepts: <b>${s.concept}</b> of 10 &nbsp; Total: <b>${s.total}</b> of 15</p><p>${starHtml(stars)}</p><p class="note">At the event, a tie is broken by the identify points.</p></div><table class="sum"><tbody>${rows}</tbody></table>`;
+  const again = el('button', { className: 'btn' }, 'New station');
+  again.addEventListener('click', intro);
+  main.append(el('p'), again);
+}
+intro();
+</script></body></html>
