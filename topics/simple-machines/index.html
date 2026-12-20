@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Topic</title><link rel="stylesheet" href="../../web/style.css"></head>
+<title>Topic</title><link rel="stylesheet" href="../../web/style.css?v=3"></head>
 <body>
 <main class="wrap">
 <section class="hero" id="hero"><i class="blob b1"></i><i class="blob b2"></i><div><h2 id="ht"></h2><p id="hp"></p></div></section>
@@ -10,7 +10,7 @@
 </main>
 <script type="module">
 import { mountHeader, mountFooter, el, $, getStars, starHtml } from '../../web/app.js';
-const t = await (await fetch('topic.json')).json();
+const t = await (await fetch('topic.json', { cache: 'no-store' })).json();
 document.title = t.title; mountHeader({ title: t.title, backHref: '../../index.html', backLabel: 'Hub' });
 $('#ht').textContent = t.title; $('#hp').textContent = t.blurb;
 $('#by').textContent = 'By ' + t.byline;
